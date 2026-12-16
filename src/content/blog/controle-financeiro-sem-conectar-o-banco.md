@@ -194,9 +194,8 @@ pendência.
 
 **Ninguém pede a sua senha bancária, e não existe Open Finance.** O Monnif não tem acesso a
 conta nenhuma sua: o que entra lá é o que você anota ou o arquivo que você mesmo baixou. Como
-os dados são guardados está em [segurança](/seguranca/). E se o que você quer é não anotar
-nada, a [comparação entre planilha, apps e o Monnif](/comparar/) diz com franqueza onde um app
-com conexão resolve melhor.
+os dados são guardados está em [segurança](/seguranca/), e o que muda frente à planilha e aos
+apps conectados, na [comparação entre planilha, apps e o Monnif](/comparar/).
 
 **O histórico entra pelo extrato.** [Importar](/docs/dados/importar/) aceita OFX e CSV, mostra
 uma prévia antes de gravar qualquer coisa, reconhece o que você já tinha lançado como previsto

@@ -44,10 +44,10 @@ const LINHAS = [
     monnif: { s: "ok", t: "Orçamento + saldo previsto" },
   },
   {
-    criterio: "Conexão com o banco",
-    planilha: { s: "nao", t: "Não tem" },
-    apps: { s: "ok", t: "Open Finance, quase sempre pago" },
-    monnif: { s: "meio", t: "Não, por escolha. Você importa o extrato" },
+    criterio: "Acesso à sua conta bancária",
+    planilha: { s: "ok", t: "Nenhum" },
+    apps: { s: "meio", t: "Open Finance, quase sempre no pago" },
+    monnif: { s: "ok", t: "Nenhum: você importa o extrato" },
   },
   {
     criterio: "Preço",
@@ -79,7 +79,7 @@ const duvidas = [
   {
     pergunta: "Por que o Monnif não conecta no meu banco?",
     resposta:
-      "Porque conectar exige entregar acesso à sua conta bancária a mais um intermediário, e a gente preferiu não ser esse intermediário. O caminho aqui é você baixar o extrato no site do próprio banco e mandar o arquivo — um passo a mais, e a chave da sua conta nunca sai de lá. Se conexão automática é obrigatória para você, um app com Open Finance atende melhor.",
+      "Porque conectar exige entregar acesso à sua conta bancária a mais um intermediário, e a gente preferiu não ser esse intermediário. O caminho aqui é você baixar o extrato no site do próprio banco e mandar o arquivo — um passo a mais, e a chave da sua conta nunca sai de lá.",
   },
   {
     pergunta: "Dá para trazer a minha planilha para o Monnif?",
@@ -89,7 +89,7 @@ const duvidas = [
   {
     pergunta: "O que o Monnif ainda não faz?",
     resposta:
-      "Não conecta em banco e não acompanha investimento. Se algum desses é indispensável para você, é melhor saber agora.",
+      "Não conecta em banco, por escolha — o histórico entra pelo extrato importado — e não acompanha investimento. O foco é o dinheiro do mês: contas, cartão, orçamento e o saldo dos próximos dias.",
   },
   {
     pergunta: "O Monnif é grátis mesmo, ou é isca?",
@@ -167,22 +167,26 @@ const dados = grafo(
           </p>
         </div>
 
-        <h2>Quando a planilha ainda é a melhor escolha</h2>
+        <h2>Por que a planilha cansa</h2>
         <p>
-          Se você gosta de mexer em fórmula, quer um cálculo que só existe na sua
-          cabeça e o controle é só seu, a planilha ganha. Ela é infinitamente
-          moldável e não depende de ninguém. O problema dela nunca foi capacidade
-          — foi constância: ela exige que você sente no computador e digite. Duas
-          semanas de atraso e o arquivo vira ficção.
+          A planilha é infinitamente moldável e não depende de ninguém. O
+          problema dela nunca foi capacidade — foi constância: ela exige que você
+          sente no computador e digite. Duas semanas de atraso e o arquivo vira
+          ficção. Se ela estiver em CSV, o Monnif importa o que você já tem — um
+          recurso extra, opcional.
         </p>
 
-        <h2>Quando um app com conexão bancária faz mais sentido</h2>
+        <h2>Por que o Monnif não conecta no banco</h2>
         <p>
-          Se o que você quer é não anotar nada e ver os lançamentos aparecerem
-          sozinhos, um app com Open Finance resolve isso melhor que o Monnif —
-          aqui não existe conexão com banco, e isso é escolha, não pendência.
-          O custo do outro lado é entregar acesso à conta bancária, e o recurso
-          costuma morar no plano pago.
+          Um app com Open Finance traz os lançamentos sozinho e cobra duas vezes:
+          o acesso à sua conta bancária, entregue a mais um intermediário, e
+          quase sempre a assinatura. E o extrato não sabe por que você gastou nem
+          o que ainda vai vencer. Aqui não existe conexão com banco, e isso é
+          escolha, não pendência: quem quer o histórico
+          <a href="/recursos/importar-extrato/">importa o extrato</a> baixado no
+          site do próprio banco, um recurso extra, opcional. O raciocínio
+          completo está em
+          <a href="/blog/controle-financeiro-sem-conectar-o-banco/">app de controle financeiro sem conectar o banco</a>.
         </p>
 
         <h2>Onde o Monnif é diferente</h2>
