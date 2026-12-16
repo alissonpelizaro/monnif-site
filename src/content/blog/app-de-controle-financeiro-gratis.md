@@ -84,7 +84,9 @@ Para casal, as perguntas são três: o grátis vale para os dois? Existe cobran�
 Cada um tem o próprio login? O que vem depois — a divisão das contas da casa — está em
 [dividir as contas do casal](/blog/dividir-contas-do-casal/).
 
-Para o WhatsApp, a pergunta é se ele está no grátis e qual é a cota de mensagens. E, antes de
+Para o WhatsApp, a pergunta é se ele está no grátis e qual é a cota de mensagens — a resposta
+de dez apps do mercado está em
+[os 10 melhores apps financeiros grátis com WhatsApp](/blog/melhores-apps-financeiros-whatsapp/). E, antes de
 vincular o número, as perguntas de segurança de
 [controle financeiro pelo WhatsApp](/blog/controle-financeiro-pelo-whatsapp/).
 

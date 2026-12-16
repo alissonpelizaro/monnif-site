@@ -15,7 +15,8 @@ consegue ler, e o que um celular perdido consegue fazer com a sua conta.
 Este texto separa os três tipos de solução que existem e lista o que checar antes de vincular
 o seu número a qualquer um deles. Por que anotar pelo WhatsApp funciona quando o app não
 funciona já está em [anotar gasto pelo WhatsApp](/blog/anotar-gasto-pelo-whatsapp/). Aqui o
-assunto é escolher.
+assunto é escolher — e dez apps do mercado comparados pelo que dão de graça estão em
+[os 10 melhores apps financeiros grátis com WhatsApp](/blog/melhores-apps-financeiros-whatsapp/).
 
 ## Os três jeitos de controlar gastos pelo WhatsApp
 

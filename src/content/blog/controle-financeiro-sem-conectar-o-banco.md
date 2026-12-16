@@ -1,8 +1,8 @@
 ---
 title: "App de controle financeiro sem conectar o banco: o que você perde e o que ganha"
-description: "O Open Finance traz o extrato sozinho, mas não sabe por que você gastou nem o que ainda vai vencer. Quando conectar compensa e como controlar sem conectar."
+description: "O Open Finance traz o extrato sozinho, mas não sabe por que você gastou nem o que ainda vai vencer. O que a conexão não resolve e como controlar sem conectar."
 date: 2026-10-21
-atualizado: 2026-10-30
+atualizado: 2026-12-16
 tag: "Finanças pessoais"
 capa: "https://images.unsplash.com/photo-1633265486064-086b219458ec?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
@@ -14,8 +14,8 @@ decidir antes, o banco não conhece.
 
 Isso não faz do Open Finance um vilão. Ele é regulado pelo Banco Central, a autorização é sua
 e dá para desfazer quando quiser. A pergunta é outra: o que você ganha entregando o extrato a
-mais uma empresa, e se isso vale o que custa. Este texto faz essa conta, diz quando conectar
-compensa e mostra o método para quem prefere não conectar.
+mais uma empresa, e se isso vale o que custa. Este texto faz essa conta, responde os
+argumentos a favor de conectar e mostra o método que controla melhor sem conexão.
 
 ## Os dois jeitos de um app ler a sua conta
 
@@ -113,32 +113,34 @@ extrato uma vez por mês para conferir. O extrato pega o que você esqueceu; a a
 motivo, o autor e o que ainda vai vencer. Nenhuma das duas entrega acesso à sua conta a
 ninguém.
 
-## Quando conectar compensa
+## Os três argumentos para conectar
 
-Tem casos em que a conexão é a escolha certa, e vale dizer quais:
+São sempre os mesmos três, e nenhum deles se sustenta até o fim do mês:
 
-- **Muitas contas e muito volume.** Quatro bancos, três cartões, dezenas de transações por dia
-  — o caso típico de quem mistura conta pessoal com a da empresa sem separar.
-- **Você só quer o retrovisor.** Saber para onde o dinheiro foi no ano, sem a pretensão de
-  planejar o mês que vem.
-- **Você sabe que não vai anotar nem importar.** Conectado é melhor do que nada, e nada é o que
-  sobra de quase todo controle que depende de uma disciplina que você não tem.
+- **"Tenho muitas contas e muito volume."** Quatro bancos e três cartões são justamente onde a
+  conexão mais erra: mais "PIX ENVIADO" para revisar e mais sincronização para cair. O que
+  resolve volume é separar — uma conta para a casa, outra para a empresa, cada uma com o seu
+  número, como em [um WhatsApp para a casa, outro para a empresa](/blog/um-whatsapp-para-cada-conta/).
+- **"Só quero saber para onde o dinheiro foi."** Para o retrovisor, o extrato importado uma vez
+  por mês entrega o mesmo histórico, sem acesso permanente a nada.
+- **"Sei que não vou anotar."** É o argumento mais forte, e é o que a anotação por mensagem
+  desmonta: "almoço 38" no WhatsApp leva cinco segundos — os 12 minutos e meio por mês da conta
+  acima. E o que escapar aparece no extrato do mês, na conferência.
 
-Na maior parte dos apps grandes, a sincronização bancária é recurso do plano pago. Entre na
-conta sabendo disso: você vai pagar para entregar o extrato, e ainda revisar as categorias.
+Na maior parte dos apps grandes, a sincronização bancária ainda é recurso do plano pago: você
+paga para entregar o extrato, e continua revisando as categorias.
 
-## Se for conectar, cinco cuidados
+## Se você já conectou algum app, quatro verificações
 
-1. **A autorização acontece no app do seu banco.** Nunca por link recebido em SMS, e-mail ou
+1. **Veja quem tem acesso.** No app do banco, procure "Open Finance" ou "compartilhamento de
+   dados". Ali aparece cada empresa que recebe as suas contas — e pode não ser o nome do app
+   que você baixou, e sim o da empresa que faz a conexão para ele.
+2. **Encerre o que você não usa.** O botão está na mesma tela. Autorização esquecida é extrato
+   indo, todo dia, para um app que você nem abre mais.
+3. **Autorização só acontece no app do seu banco.** Nunca por link recebido em SMS, e-mail ou
    WhatsApp. Tela de "autorizar compartilhamento" fora do app oficial do banco é golpe.
-2. **Ninguém pede senha, token ou código por mensagem ou telefone.** Nem o banco, nem o app de
+4. **Ninguém pede senha, token ou código por mensagem ou telefone.** Nem o banco, nem o app de
    finanças, nem "a central do Open Finance".
-3. **Leia o nome na tela de autorização.** É quem vai receber os seus dados — e pode não ser o
-   nome do app que você baixou, e sim o da empresa que faz a conexão para ele.
-4. **Autorize só o que o controle precisa.** Conta e cartão bastam. Se o app deixar escolher,
-   empréstimos e investimentos ficam de fora.
-5. **Saiba onde desfazer.** No app do banco, procure "Open Finance" ou "compartilhamento de
-   dados". Ali aparece quem tem acesso às suas contas e o botão de encerrar.
 
 ## O método sem conexão
 
@@ -194,9 +196,8 @@ pendência.
 
 **Ninguém pede a sua senha bancária, e não existe Open Finance.** O Monnif não tem acesso a
 conta nenhuma sua: o que entra lá é o que você anota ou o arquivo que você mesmo baixou. Como
-os dados são guardados está em [segurança](/seguranca/). E se o que você quer é não anotar
-nada, a [comparação entre planilha, apps e o Monnif](/comparar/) diz com franqueza onde um app
-com conexão resolve melhor.
+os dados são guardados está em [segurança](/seguranca/), e o que muda frente à planilha e aos
+apps conectados, na [comparação entre planilha, apps e o Monnif](/comparar/).
 
 **O histórico entra pelo extrato.** [Importar](/docs/dados/importar/) aceita OFX e CSV, mostra
 uma prévia antes de gravar qualquer coisa, reconhece o que você já tinha lançado como previsto

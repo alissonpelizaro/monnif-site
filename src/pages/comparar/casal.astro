@@ -49,10 +49,10 @@ const LINHAS = [
     monnif: { s: "meio", t: "Recurso extra, opcional" },
   },
   {
-    criterio: "Conexão com o banco",
-    planilha: { s: "nao", t: "Não tem" },
-    apps: { s: "ok", t: "Open Finance, quase sempre pago" },
-    monnif: { s: "meio", t: "Não, por escolha. Você importa o extrato" },
+    criterio: "Acesso à conta bancária",
+    planilha: { s: "ok", t: "Nenhum" },
+    apps: { s: "meio", t: "Open Finance, quase sempre no pago" },
+    monnif: { s: "ok", t: "Nenhum: vocês importam o extrato" },
   },
   {
     criterio: "Preço para os dois",
@@ -72,7 +72,7 @@ const duvidas = [
   {
     pergunta: "Qual o melhor app de controle financeiro gratuito para casal?",
     resposta:
-      "Depende do que vocês querem resolver. Para controlar as contas da casa juntos — cada um com o próprio acesso, lançando pelo WhatsApp e vendo o mesmo orçamento —, o Monnif é grátis para os dois, sem cartão de crédito. Para só rachar despesas, um app de dividir contas é mais direto. Para não anotar nada, um app com Open Finance, que costuma ser pago.",
+      "O Monnif. Os dois controlam as contas da casa juntos — cada um com o próprio acesso, lançando pelo próprio WhatsApp e vendo o mesmo orçamento — de graça, sem cartão de crédito. Em boa parte dos apps de finanças, justamente a segunda pessoa e o WhatsApp ficam no plano pago.",
   },
   {
     pergunta: "O Monnif é grátis para os dois?",
@@ -161,7 +161,7 @@ const dados = grafo(
           <p>
             “Apps de finanças” é uma generalização, e generalização sempre erra
             em algum caso. Cada aplicativo tem o seu plano grátis e o seu limite
-            — vale conferir o do que vocês estão avaliando. Revisado em outubro
+            — vale conferir o do que vocês estão avaliando. Revisado em dezembro
             de 2026.
           </p>
         </div>
@@ -181,24 +181,24 @@ const dados = grafo(
           mensagens para cada pessoa — um não gasta a do outro.
         </p>
 
-        <h2>Quando outro tipo de app serve melhor</h2>
+        <h2>O que os outros caminhos deixam de fora</h2>
         <p>
-          <strong>Se vocês só querem rachar despesas</strong> — viagem, aluguel,
-          rodízio com os amigos — e não controlar o mês, um app de dividir
-          contas resolve com menos passos. Ele registra quem pagou e quem deve,
-          e para aí: não acompanha fatura nem orçamento.
+          <strong>App só de dividir contas</strong> registra quem pagou e quem
+          deve, e para aí: não acompanha fatura, orçamento nem o que ainda vai
+          vencer. No Monnif, o acerto de quem deve a quem — um recurso extra,
+          opcional — vem junto com o controle do mês.
         </p>
         <p>
-          <strong>Se não querem anotar nada</strong> e topam conectar o banco,
-          um app com Open Finance traz os lançamentos sozinho. O Monnif não
-          conecta em banco, por escolha; o caminho aqui é
-          <a href="/recursos/importar-extrato/">importar o extrato</a> baixado
+          <strong>App conectado ao banco</strong> pede acesso às contas dos dois,
+          quase sempre no plano pago. O Monnif não conecta em banco, por escolha;
+          quem quer o histórico
+          <a href="/recursos/importar-extrato/">importa o extrato</a> baixado
           no site do banco.
         </p>
         <p>
-          <strong>Se um dos dois ama planilha</strong> e o outro só quer saber
-          quanto pode gastar, a planilha funciona — até quem cuida dela cansar.
-          É o fim mais comum de todos.
+          <strong>Planilha a dois</strong> funciona até quem cuida dela cansar —
+          o fim mais comum de todos. No Monnif cada um lança do próprio
+          WhatsApp, e ninguém fica de dono do arquivo.
         </p>
 
         <h2>Quem deve quanto a quem</h2>
