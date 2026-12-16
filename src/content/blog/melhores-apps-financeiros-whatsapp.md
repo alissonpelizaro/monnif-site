@@ -34,8 +34,8 @@ Cada app foi olhado pelas mesmas cinco perguntas, nesta ordem de peso:
    de um app grátis se pagar estão em
    [app de controle financeiro grátis](/blog/app-de-controle-financeiro-gratis/).
 
-Ficaram de fora os apps em que o lançamento acontece só dentro do app, por melhores que
-sejam. A lista é sobre anotar pelo WhatsApp.
+Ficaram de fora os apps em que o lançamento acontece só dentro do app. A lista é sobre anotar
+pelo WhatsApp.
 
 ## Os 10, lado a lado
 
@@ -53,7 +53,7 @@ sejam. A lista é sobre anotar pelo WhatsApp.
 | 10 | Meu Assessor | Não tem grátis | Garantia de 7 dias | R$ 59,90/mês ou 12x de R$ 29,90 |
 
 Só cinco dos dez deixam lançar pelo WhatsApp de graça e sem prazo. Dois desses cinco param em
-5 ou 30 lançamentos. Plano muda: confira a página de cada um antes de assinar.
+5 ou 30 lançamentos. Preço e plano mudam; os daqui são de 16 de dezembro de 2026.
 
 ## Por que o Monnif está em 1º lugar
 
@@ -90,74 +90,88 @@ conta nos três. Nem todo app da lista diz ter as duas lojas.
 senha do banco. A conversa com o assistente não treina modelo nenhum. Quem paga a conta está
 em [por que o Monnif é grátis](/blog/por-que-o-monnif-e-gratuito/).
 
-**Onde ele perde.** A [foto do cupom](/blog/foto-do-cupom-no-whatsapp/) é recurso extra no
-Monnif; no AppBolso, a foto do comprovante está no grátis. O Monnif não se conecta ao banco,
-por escolha; o Jota conecta pelo Open Finance, com o número de bancos conforme o plano. Quem
-não quer anotar nada fica melhor com um app conectado — o que se perde e o que se ganha está em
+**O que ele não faz, por escolha.** Não se conecta ao banco: ninguém pede a sua senha nem
+acesso à sua conta, e quem quer trazer o histórico [importa o extrato](/docs/dados/importar/)
+baixado no site do próprio banco — o porquê está em
 [app de controle financeiro sem conectar o banco](/blog/controle-financeiro-sem-conectar-o-banco/).
-E o Monnif não acompanha investimento.
+A [foto do cupom](/blog/foto-do-cupom-no-whatsapp/) é recurso extra, opcional; texto e áudio,
+que cobrem o dia a dia, são grátis. E não acompanha investimento: o foco é o dinheiro do mês.
 
 ## Do 2º ao 10º
 
+Cada um com o que a página oficial informa e o que falta frente ao Monnif.
+
 ### 2. AppBolso
 
-O grátis mais generoso em formato: texto, áudio e foto do comprovante no WhatsApp, "grátis
-para sempre", sem cartão no cadastro. Não pede senha do banco — importa a fatura do cartão em
-PDF e o extrato OFX, com as parcelas indo para os meses certos. Tem painel no navegador e app
-na Google Play. Perde o primeiro lugar na conta a dois: a casa com duas pessoas ou mais é o
-plano Casa, de R$ 39,90 por mês.
+Texto, áudio e foto do comprovante no WhatsApp no plano grátis, sem cartão no cadastro e sem
+senha do banco. Tem painel no navegador e app na Google Play.
+
+**Frente ao Monnif:** a casa com duas pessoas ou mais é o plano Casa, de R$ 39,90 por mês —
+R$ 478,80 por ano pelo que no Monnif é grátis. A página não cita app na App Store.
 
 ### 3. Jota
 
-Mais conta com assistente do que app de controle. Anota por texto, áudio ou imagem, faz Pix e
-pagamento pela conversa e conecta bancos pelo Open Finance. O grátis custa R$ 0, com um limite
-de uso que renova a cada dia; o Pro custa R$ 30 e o Max, R$ 200 por mês. É a escolha de quem
-quer o gasto aparecendo sozinho. A página não fala em conta compartilhada.
+Mais conta digital com assistente do que app de controle: anota por texto, áudio ou imagem,
+faz Pix e pagamento pela conversa e lê os bancos pelo Open Finance. O grátis tem um limite de
+uso que renova a cada dia; o Pro custa R$ 30 e o Max, R$ 200 por mês.
+
+**Frente ao Monnif:** a página não fala em conta compartilhada nem em compra parcelada
+distribuída nas faturas, e o controle depende de autorizar o acesso dos seus bancos.
 
 ### 4. FinWapp
 
-Grátis para sempre e sem cartão, com até 30 gastos por mês pelo WhatsApp, só em texto.
-Consultar o resumo não gasta o limite. Áudio, foto, parcelas com fechamento de fatura e um
-dependente com o próprio WhatsApp ficam no Plus, de R$ 9,90 por mês ou R$ 89 por ano. Não pede
-senha de banco.
+Grátis para sempre e sem cartão, com até 30 gastos por mês pelo WhatsApp, só em texto. Áudio,
+foto, parcelas com fechamento de fatura e um dependente ficam no Plus, de R$ 9,90 por mês ou
+R$ 89 por ano.
+
+**Frente ao Monnif:** 30 gastos acabam no dia 10 para quem anota três por dia, e áudio,
+parcela e a segunda pessoa só vêm pagando.
 
 ### 5. Ganhos e Gastos
 
-App grátis no Android e no iPhone, com o WhatsApp como degustação: cinco lançamentos por lá no
-plano gratuito, ilimitado no Pro, de R$ 20 por mês. Serve para quem quer um app e usa o
-WhatsApp de vez em quando.
+App grátis no Android e no iPhone, mas o WhatsApp do plano gratuito são cinco lançamentos;
+ilimitado, só no Pro, de R$ 20 por mês.
+
+**Frente ao Monnif:** o WhatsApp, que é o motivo da busca, é pago.
 
 ### 6. MyHermes
 
 O plano Terra é grátis e sem cartão, mas é, nas palavras da própria página, "o aplicativo
-inteiro, sem o WhatsApp". O assistente — áudio, texto e foto do boleto — está no Olimpo, com
-sete dias de teste sem cartão e depois 12x de R$ 18,97. Acabado o teste, a conta volta para o
-Terra sem cobrança.
+inteiro, sem o WhatsApp". O assistente está no Olimpo, com sete dias de teste sem cartão e
+depois 12x de R$ 18,97.
+
+**Frente ao Monnif:** depois de sete dias, o WhatsApp é pago.
 
 ### 7. Calculando Riquezas
 
-Painel grátis para sempre, com registro ilimitado, importação de OFX e CSV e nenhuma senha de
-banco. O WhatsApp — texto e foto do comprovante, cada pessoa no próprio número — é do plano
-Controle, de R$ 14,90 por mês ou R$ 149 por ano.
+Painel grátis para sempre, com registro ilimitado e importação de OFX e CSV. O WhatsApp é do
+plano Controle, de R$ 14,90 por mês ou R$ 149 por ano.
+
+**Frente ao Monnif:** o WhatsApp é pago.
 
 ### 8. Controlei
 
-Assistente no WhatsApp com controle de cartão e de fatura, sem conexão com banco. Não tem plano
-grátis: são sete dias de teste sem cartão e depois R$ 19,90 por mês ou R$ 179,90 por ano.
+Assistente no WhatsApp com controle de cartão e de fatura, sem conexão com banco. São sete
+dias de teste sem cartão e depois R$ 19,90 por mês ou R$ 179,90 por ano.
+
+**Frente ao Monnif:** não tem plano grátis.
 
 ### 9. ZapGastos
 
-Completo no pago: texto, áudio e foto, cartões e faturas, Open Finance no plano mais caro, app
-nas duas lojas e até Telegram. Não tem plano grátis, tem garantia de sete dias. O plano só de
-WhatsApp custa R$ 29,90 por mês, ou R$ 9,90 por mês no anual; família, até cinco pessoas,
-começa no Plus.
+Texto, áudio e foto, cartões e faturas, Open Finance no plano mais caro e app nas duas lojas.
+O plano só de WhatsApp custa R$ 29,90 por mês, ou R$ 9,90 por mês no anual; família começa no
+Plus. Tem garantia de sete dias.
+
+**Frente ao Monnif:** não tem plano grátis, e a conta a dois custa R$ 358,80 por ano no Plus
+anual.
 
 ### 10. Meu Assessor
 
-O mais amplo e o mais caro da lista: além das finanças, agenda, tarefas e notas fiscais, Open
-Finance somente leitura e família sem limite de pessoas, cada uma no próprio WhatsApp. Não tem
-plano grátis — são sete dias para pedir o dinheiro de volta. Custa R$ 59,90 por mês, ou 12x de
+Finanças, agenda, tarefas e notas fiscais, Open Finance somente leitura e família sem limite
+de pessoas. São sete dias para pedir o dinheiro de volta; depois, R$ 59,90 por mês ou 12x de
 R$ 29,90 no anual.
+
+**Frente ao Monnif:** não tem plano grátis e é o mais caro da lista.
 
 ## Como isso fica no Monnif
 
@@ -185,8 +199,9 @@ em [limites e privacidade](/docs/assistente/limites/).
 
 ## O teste das três mensagens
 
-Escolha dois apps da lista e mande para os dois as mesmas três mensagens: "almoço 38 no
-débito", "geladeira 3.000 em 10x no cartão" e um áudio dizendo "cento e oitenta no mercado".
-Depois pergunte aos dois quanto você gastou com alimentação este mês.
+Vincule o seu WhatsApp no Monnif e mande três mensagens: "almoço 38 no débito", "geladeira
+3.000 em 10x no cartão" e um áudio dizendo "cento e oitenta no mercado". Depois pergunte
+quanto você gastou com alimentação este mês.
 
-O que responder R$ 218, com a geladeira em dez parcelas de R$ 300, merece o seu número.
+A resposta é R$ 218, com a geladeira em dez parcelas de R$ 300, cada uma na fatura certa.
+Faça o mesmo com o app que você usa hoje e compare.

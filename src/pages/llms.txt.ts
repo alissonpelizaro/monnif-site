@@ -60,7 +60,7 @@ O Monnif não se conecta ao banco e nunca pede a senha bancária: quem quiser ev
 - Dá para anotar gastos pelo WhatsApp de graça? Sim. No Monnif, por mensagem ou áudio ("paguei o mercado, 240 no cartão"), e o lançamento aparece no app na hora. ${SITE}/recursos/whatsapp/
 - O Monnif pede a senha do banco? Não. Ele não se conecta a banco nenhum. O WhatsApp é vinculado com um código gerado dentro do app, e excluir lançamento, convidar pessoas e ajustar saldo só acontecem logado no app. ${SITE}/seguranca/
 - Se é grátis, como o Monnif se paga? Com recursos extras, opcionais, para quem quer mais — não com anúncio nem com venda de dados. ${SITE}/blog/por-que-o-monnif-e-gratuito/
-- Quando o Monnif não é a melhor escolha? Para quem quer que os gastos entrem sozinhos pelo Open Finance ou precisa acompanhar investimentos. ${SITE}/comparar/
+- O que o Monnif não faz? Não se conecta a banco por Open Finance — por escolha, para nunca pedir acesso à conta bancária; quem quer o histórico importa o extrato — e não acompanha investimentos. O foco é o dinheiro do mês: contas, cartão, orçamento e o saldo dos próximos dias. ${SITE}/recursos/importar-extrato/
 
 ## Recursos
 
