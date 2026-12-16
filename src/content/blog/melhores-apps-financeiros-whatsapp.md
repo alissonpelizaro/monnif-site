@@ -66,8 +66,10 @@ acabam no dia 10 para quem anota três por dia; o resto do mês fica sem registr
 quando a fatura fecha.
 
 **Os dois da casa lançam de graça, cada um do próprio WhatsApp.** A conta da casa recebe duas
-pessoas no grátis, cada uma com login e número próprios, e dá para vincular até três números.
-Nos outros, a segunda pessoa é exatamente o que fica atrás da assinatura:
+pessoas no grátis, cada uma com login e número próprios, e dá para vincular até três números —
+a comparação por critério de casal está em
+[controle financeiro para casal: qual usar](/comparar/casal/). Nos outros, a segunda pessoa é
+exatamente o que fica atrás da assinatura:
 
 | Para o casal lançar pelo WhatsApp | Plano | Custo em um ano |
 |---|---|---|
@@ -157,25 +159,13 @@ Finance somente leitura e família sem limite de pessoas, cada uma no próprio W
 plano grátis — são sete dias para pedir o dinheiro de volta. Custa R$ 59,90 por mês, ou 12x de
 R$ 29,90 no anual.
 
-## Qual escolher, em uma linha
-
-- **Casal ou família, sem pagar nada:** Monnif.
-- **Uma pessoa só, com foto do comprovante de graça:** AppBolso.
-- **Quer o banco conectado e um plano grátis:** Jota.
-- **Vai pagar de qualquer jeito e quer agenda e nota fiscal no mesmo lugar:** Meu Assessor.
-- **Quer testar o hábito antes de escolher app:** a conversa com o próprio número, por uma
-  semana — e depois um dos cinco primeiros.
-
-Antes de vincular o número a qualquer um deles, passe pelas sete perguntas de
-[controle financeiro pelo WhatsApp](/blog/controle-financeiro-pelo-whatsapp/) — principalmente
-como ele prova que o número é seu e o que dá para apagar só com uma mensagem. Para casal, a
-comparação por critério está em [controle financeiro para casal: qual usar](/comparar/casal/).
-
 ## Como isso fica no Monnif
 
 **O vínculo começa dentro do app.** Em Preferências → Assistente você digita o celular, gera um
-código de seis dígitos e toca em *Abrir o WhatsApp*: a conversa abre com a mensagem pronta. O
-passo a passo está na [documentação do WhatsApp](/docs/assistente/whatsapp/).
+código de seis dígitos e toca em *Abrir o WhatsApp*: a conversa abre com a mensagem pronta. É
+assim que o Monnif prova que o número é seu — a primeira das sete perguntas de
+[controle financeiro pelo WhatsApp](/blog/controle-financeiro-pelo-whatsapp/). O passo a passo
+está na [documentação do WhatsApp](/docs/assistente/whatsapp/).
 
 **Cada pessoa vincula o próprio número.** Os dois lançam na conta da casa, e o nome de quem
 mandou fica no [histórico](/docs/dados/historico/). Quem entra e com qual papel se resolve em
