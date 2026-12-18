@@ -1,0 +1,194 @@
+---
+import Base from "../../layouts/Base.astro";
+import Cta from "../../components/Cta.astro";
+import { ALTERNATIVAS, CRITERIOS, MONNIF } from "../../data/alternativas";
+import { CRIAR_CONTA } from "../../data/app";
+import { SITE, grafo, migalha, resumir } from "../../data/seo";
+
+export function getStaticPaths() {
+  return ALTERNATIVAS.map((a) => ({ params: { app: a.slug }, props: { alt: a } }));
+}
+
+const { alt } = Astro.props;
+const outras = ALTERNATIVAS.filter((a) => a.slug !== alt.slug);
+const url = `${SITE}/alternativa-ao/${alt.slug}/`;
+const data = new Date(`${alt.conferido}T12:00:00`).toLocaleDateString("pt-BR", {
+  day: "numeric",
+  month: "long",
+  year: "numeric",
+});
+
+const duvidas = [
+  {
+    pergunta: `Qual a melhor alternativa grátis ao ${alt.nome}?`,
+    resposta: `O Monnif. ${alt.lacuna} No Monnif, o lançamento pelo WhatsApp por texto e áudio, a conta da casa para duas pessoas — cada uma no próprio WhatsApp — e o cartão com fatura e parcelas estão no plano grátis, sem prazo e sem cartão no cadastro, com app no Android, no iPhone e no navegador.`,
+  },
+  {
+    pergunta: "O Monnif é grátis mesmo?",
+    resposta:
+      "É. O grátis não expira, não é teste e não pede cartão de crédito no cadastro. Não tem anúncio e não vende dados. O que existe além dele são recursos extras, opcionais, como a leitura de cupom por foto.",
+  },
+  {
+    pergunta: `Dá para trocar o ${alt.nome} pelo Monnif sem perder o histórico?`,
+    resposta:
+      "Dá. Baixe o extrato do seu banco em OFX ou CSV e importe no Monnif: ele mostra uma prévia antes de gravar e desfaz a importação inteira com um botão. A importação é um recurso extra, opcional; do dia da troca em diante, o gasto entra pelo WhatsApp, de graça.",
+  },
+  {
+    pergunta: "O Monnif pede a senha do banco?",
+    resposta:
+      "Não. O Monnif não se conecta a banco nenhum. O WhatsApp é vinculado com um código gerado dentro do app, e excluir lançamento, convidar pessoas e ajustar saldo só acontecem com você logado no app.",
+  },
+];
+
+const dados = grafo(
+  // Mesmo `@id` do WebPage do Base.astro: só acrescenta o assunto e a data.
+  { "@type": "WebPage", "@id": `${url}#pagina`, about: { "@id": `${SITE}/#app` }, dateModified: alt.conferido },
+  {
+    "@type": "FAQPage",
+    "@id": `${url}#duvidas`,
+    mainEntity: duvidas.map((d) => ({
+      "@type": "Question",
+      name: d.pergunta,
+      acceptedAnswer: { "@type": "Answer", text: d.resposta },
+    })),
+  },
+  migalha([{ nome: "Alternativas", url: "/alternativa-ao/" }, { nome: alt.nome }]),
+);
+---
+
+<Base
+  title={`Alternativa ao ${alt.nome}: Monnif, grátis no WhatsApp — Monnif`}
+  description={resumir(`${alt.lacuna} No Monnif, o WhatsApp e a conta a dois são grátis.`)}
+>
+  <script type="application/ld+json" is:inline slot="head" set:html={JSON.stringify(dados)} />
+
+  <div class="page-head">
+    <div class="wrap">
+      <p class="kicker"><a href="/alternativa-ao/">Alternativas</a> · {alt.nome}</p>
+      <h1>Alternativa ao {alt.nome}:<br /><span class="grad-text">o Monnif, grátis no WhatsApp.</span></h1>
+      <p class="lead">
+        {alt.lacuna} No Monnif, o WhatsApp por texto e áudio, a conta da casa
+        para duas pessoas e o cartão com fatura e parcelas estão no plano
+        grátis — sem prazo e sem cartão no cadastro.
+      </p>
+      <div class="cta-row" style="justify-content:center;margin-top:26px">
+        <a class="btn btn-primary btn-lg" href={CRIAR_CONTA(`alternativa-${alt.slug}`)} target="_blank" rel="noopener">
+          Criar conta grátis
+        </a>
+      </div>
+      <p class="updated">Comparação conferida em {data}.</p>
+    </div>
+  </div>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cmp reveal">
+        <table>
+          <thead>
+            <tr>
+              <th></th>
+              <th>{alt.nome}</th>
+              <th class="is-monnif">Monnif</th>
+            </tr>
+          </thead>
+          <tbody>
+            {CRITERIOS.map((c) => (
+              <tr>
+                <th scope="row">{c.nome}</th>
+                <td class={`v-${alt.linhas[c.chave][0]}`} data-col={alt.nome}>
+                  <span class="v-ico" aria-hidden="true" />
+                  {alt.linhas[c.chave][1]}
+                </td>
+                <td class={`v-${MONNIF[c.chave][0]} is-monnif`} data-col="Monnif">
+                  <span class="v-ico" aria-hidden="true" />
+                  {MONNIF[c.chave][1]}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="prose">
+        <h2>O que o {alt.nome} oferece</h2>
+        <p>{alt.oferece}</p>
+
+        <h2>O que muda no Monnif</h2>
+        <ul>
+          {alt.falta.map((f) => <li>{f}</li>)}
+        </ul>
+
+        <h2>Como trocar o {alt.nome} pelo Monnif</h2>
+        <ol>
+          <li>
+            <a href={CRIAR_CONTA(`alternativa-${alt.slug}`)} target="_blank" rel="noopener">Crie a conta grátis</a>
+            — sem cartão de crédito.
+          </li>
+          <li>
+            Cadastre os <a href="/docs/dia-a-dia/cartoes/">cartões</a> com o dia de
+            fechamento e as <a href="/docs/dia-a-dia/despesas/">contas fixas</a>.
+          </li>
+          <li>
+            Vincule o seu <a href="/recursos/whatsapp/">WhatsApp</a> em Preferências →
+            Assistente e mande o primeiro gasto: “mercado, 180 no cartão”.
+          </li>
+          <li>
+            Vai usar a dois? <a href="/docs/conta/usuarios/">Convide a outra pessoa</a>
+            — ela vincula o próprio WhatsApp.
+          </li>
+          <li>
+            Quer o histórico? <a href="/docs/dados/importar/">Importe o extrato</a> OFX
+            ou CSV do seu banco, um recurso extra, opcional.
+          </li>
+        </ol>
+
+        <div class="note">
+          <p>
+            Informações do {alt.nome} conferidas em {data}, em
+            {alt.fontes.map((f, i) => (
+              <>
+                {i > 0 && " e "}
+                <a href={f} target="_blank" rel="nofollow noopener">{new URL(f).hostname.replace(/^www\./, "")}</a>
+              </>
+            ))}. Planos e preços mudam; esta página é do Monnif. A comparação dos dez
+            apps de finanças com WhatsApp lado a lado está em
+            <a href="/blog/melhores-apps-financeiros-whatsapp/">os 10 melhores apps financeiros grátis com WhatsApp</a>.
+          </p>
+        </div>
+
+        <h2>Outras alternativas</h2>
+        <p>
+          {outras.map((o, i) => (
+            <>
+              {i > 0 && " · "}
+              <a href={`/alternativa-ao/${o.slug}/`}>Alternativa ao {o.nome}</a>
+            </>
+          ))}
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="duvidas">
+    <div class="wrap">
+      <div class="page-head" style="padding-bottom:34px">
+        <h2>Perguntas de quem está trocando</h2>
+      </div>
+      <div class="faq">
+        {duvidas.map((d, i) => (
+          <details class="reveal" open={i === 0}>
+            <summary>{d.pergunta}</summary>
+            <p>{d.resposta}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Cta
+    titulo={`Saindo do ${alt.nome}?`}
+    destaque="O Monnif é grátis no WhatsApp."
+    texto="Crie a conta, vincule o seu número e mande o primeiro gasto. Grátis, sem cartão de crédito."
+    botao="Criar conta grátis"
+  />
+</Base>

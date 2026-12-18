@@ -1,0 +1,59 @@
+---
+import Base from "../../layouts/Base.astro";
+import Cta from "../../components/Cta.astro";
+import { ALTERNATIVAS } from "../../data/alternativas";
+import { SITE, grafo, lista, migalha } from "../../data/seo";
+
+const dados = grafo(
+  {
+    ...lista(
+      "Alternativas a apps de finanças",
+      ALTERNATIVAS.map((a) => ({ nome: `Alternativa ao ${a.nome}`, url: `/alternativa-ao/${a.slug}/` })),
+    ),
+    "@id": `${SITE}/alternativa-ao/#lista`,
+  },
+  migalha([{ nome: "Alternativas" }]),
+);
+---
+
+<Base
+  title="Alternativas aos apps de finanças com WhatsApp — Monnif"
+  description="AppBolso, FinWapp, Finnly, OIKO, Jota, Mobills, Organizze e outros, comparados com o Monnif: o que cada um cobra e o que no Monnif é grátis no WhatsApp."
+>
+  <script type="application/ld+json" is:inline slot="head" set:html={JSON.stringify(dados)} />
+
+  <div class="page-head">
+    <div class="wrap">
+      <p class="kicker">Comparar</p>
+      <h1>Alternativas aos apps de finanças:<br /><span class="grad-text">o que no Monnif é grátis.</span></h1>
+      <p class="lead">
+        Cada página compara um app com o Monnif pelo que interessa a quem anota
+        pelo WhatsApp: o que o grátis inclui, uso a dois, cartão com parcelas,
+        onde roda e quanto custa — com a fonte e a data de cada informação.
+      </p>
+    </div>
+  </div>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="prose">
+        <ul>
+          {ALTERNATIVAS.map((a) => (
+            <li>
+              <a href={`/alternativa-ao/${a.slug}/`}><strong>Alternativa ao {a.nome}</strong></a>
+              — {a.lacuna}
+            </li>
+          ))}
+        </ul>
+        <p>
+          Os dez apps com WhatsApp lado a lado, numa tabela só, estão em
+          <a href="/blog/melhores-apps-financeiros-whatsapp/">os 10 melhores apps financeiros grátis com WhatsApp</a>.
+          Planilha, apps e Monnif por critério, em
+          <a href="/comparar/">planilha, app ou Monnif?</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <Cta />
+</Base>
