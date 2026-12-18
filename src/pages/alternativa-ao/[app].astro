@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Cta from "../../components/Cta.astro";
-import { ALTERNATIVAS, CRITERIOS, MONNIF } from "../../data/alternativas";
+import { ALTERNATIVAS, CRITERIOS, MONNIF, artigo, cumpre } from "../../data/alternativas";
 import { CRIAR_CONTA } from "../../data/app";
 import { SITE, grafo, migalha, resumir } from "../../data/seo";
 
@@ -10,6 +10,8 @@ export function getStaticPaths() {
 }
 
 const { alt } = Astro.props;
+const art = artigo(alt);
+const pontos = cumpre(alt.linhas);
 const outras = ALTERNATIVAS.filter((a) => a.slug !== alt.slug);
 const url = `${SITE}/alternativa-ao/${alt.slug}/`;
 const data = new Date(`${alt.conferido}T12:00:00`).toLocaleDateString("pt-BR", {
@@ -25,16 +27,38 @@ const fonte = (u: string, anterior?: string) =>
 
 const duvidas = [
   {
-    pergunta: `Qual a melhor alternativa grátis ao ${alt.nome}?`,
+    pergunta: `Qual a melhor alternativa grátis ${art.ao} ${alt.nome}?`,
     resposta: `O Monnif. ${alt.lacuna} No Monnif, o lançamento pelo WhatsApp por texto e áudio, a conta da casa para duas pessoas — cada uma no próprio WhatsApp — e o cartão com fatura e parcelas estão no plano grátis, sem prazo e sem cartão no cadastro, com app no Android, no iPhone e no navegador.`,
   },
+  {
+    pergunta: `Monnif ou ${alt.nome}: qual é melhor?`,
+    resposta: alt.encerrado
+      ? `O Monnif: ${art.o} ${alt.nome} não existe mais. ${alt.porque}`
+      : `O Monnif, para quem quer controlar o mês de graça e pelo WhatsApp. Dos seis critérios desta página, ele cumpre os seis no plano grátis; ${art.o} ${alt.nome} cumpre ${pontos === 0 ? "nenhum por inteiro" : pontos}. ${alt.porque}`,
+  },
+  ...(alt.encerrado
+    ? []
+    : [
+        {
+          pergunta: `${art.O} ${alt.nome} é grátis?`,
+          resposta: `Preço na página oficial, conferida em ${data}: ${alt.linhas.preco[1]}. O Monnif é grátis, sem prazo, sem anúncio e sem cartão no cadastro.`,
+        },
+        {
+          pergunta: `${art.O} ${alt.nome} funciona pelo WhatsApp?`,
+          resposta: `WhatsApp no plano grátis ${art.do} ${alt.nome}: ${alt.linhas.whatsapp[1]}. No Monnif, o grátis lança por texto e por áudio, sem prazo, e o gasto aparece no app na hora.`,
+        },
+        {
+          pergunta: `Dá para usar ${art.o} ${alt.nome} a dois?`,
+          resposta: `Uso a dois ${art.no} ${alt.nome}: ${alt.linhas.casal[1]}. No Monnif, a conta da casa recebe duas pessoas no grátis, cada uma com o próprio login e o próprio WhatsApp.`,
+        },
+      ]),
   {
     pergunta: "O Monnif é grátis mesmo?",
     resposta:
       "É. O grátis não expira, não é teste e não pede cartão de crédito no cadastro. Não tem anúncio e não vende dados. O que existe além dele são recursos extras, opcionais, como a leitura de cupom por foto.",
   },
   {
-    pergunta: `Dá para trocar o ${alt.nome} pelo Monnif sem perder o histórico?`,
+    pergunta: `Dá para trocar ${art.o} ${alt.nome} pelo Monnif sem perder o histórico?`,
     resposta:
       "Dá. Baixe o extrato do seu banco em OFX ou CSV e importe no Monnif: ele mostra uma prévia antes de gravar e desfaz a importação inteira com um botão. A importação é um recurso extra, opcional; do dia da troca em diante, o gasto entra pelo WhatsApp, de graça.",
   },
@@ -62,7 +86,7 @@ const dados = grafo(
 ---
 
 <Base
-  title={`Alternativa ao ${alt.nome}: Monnif, grátis no WhatsApp — Monnif`}
+  title={`Alternativa ${art.ao} ${alt.nome}: Monnif, grátis no WhatsApp — Monnif`}
   description={resumir(`${alt.lacuna} No Monnif, o WhatsApp e a conta a dois são grátis.`)}
 >
   <script type="application/ld+json" is:inline slot="head" set:html={JSON.stringify(dados)} />
@@ -70,7 +94,7 @@ const dados = grafo(
   <div class="page-head">
     <div class="wrap">
       <p class="kicker"><a href="/alternativa-ao/">Alternativas</a> · {alt.nome}</p>
-      <h1>Alternativa ao {alt.nome}:<br /><span class="grad-text">o Monnif, grátis no WhatsApp.</span></h1>
+      <h1>Alternativa {art.ao} {alt.nome}:<br /><span class="grad-text">o Monnif, grátis no WhatsApp.</span></h1>
       <p class="lead">
         {alt.lacuna} No Monnif, o WhatsApp por texto e áudio, a conta da casa
         para duas pessoas e o cartão com fatura e parcelas estão no plano
@@ -115,7 +139,16 @@ const dados = grafo(
       </div>
 
       <div class="prose">
-        <h2>O que o {alt.nome} oferece</h2>
+        <h2>Monnif ou {alt.nome}: qual é melhor?</h2>
+        <p>
+          <strong>O Monnif.</strong>
+          {alt.encerrado
+            ? `${art.O} ${alt.nome} saiu do ar, e o Monnif cumpre no plano grátis os seis critérios da tabela acima.`
+            : `Dos seis critérios da tabela, ele cumpre os seis no plano grátis. ${art.O} ${alt.nome} cumpre ${pontos === 0 ? "nenhum por inteiro" : pontos === 1 ? "um" : "dois"}.`}
+        </p>
+        <p>{alt.porque}</p>
+
+        <h2>O que {art.o} {alt.nome} {alt.encerrado ? "oferecia" : "oferece"}</h2>
         <p>{alt.oferece}</p>
 
         <h2>O que muda no Monnif</h2>
@@ -123,7 +156,30 @@ const dados = grafo(
           {alt.falta.map((f) => <li>{f}</li>)}
         </ul>
 
-        <h2>Como trocar o {alt.nome} pelo Monnif</h2>
+        {alt.ano && (
+          <>
+            <h2>Quanto custa em 12 meses</h2>
+            <table>
+              <thead><tr><th>Plano</th><th>12 meses</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Monnif grátis</strong>, com WhatsApp e duas pessoas</td><td><strong>R$ 0,00</strong></td></tr>
+                {alt.ano.map(([plano, valor]) => <tr><td>{alt.nome} — {plano}</td><td>{valor}</td></tr>)}
+              </tbody>
+            </table>
+          </>
+        )}
+
+        <h2>O que já vem no Monnif grátis</h2>
+        <ul>
+          <li><a href="/docs/assistente/whatsapp/">Assistente no WhatsApp</a>, por texto e por áudio, que lança e responde com o número da sua conta.</li>
+          <li><a href="/docs/conta/usuarios/">Duas pessoas na conta da casa</a>, cada uma com login próprio, e uma segunda conta para o que é só seu.</li>
+          <li><a href="/docs/dia-a-dia/cartoes/">Dois cartões de crédito</a>, com fatura que fecha na data certa e parcelas nos meses certos.</li>
+          <li><a href="/docs/planejamento/orcamento/">Orçamento por categoria</a>, contas fixas e aviso antes do vencimento.</li>
+          <li><a href="/docs/dia-a-dia/dashboard/">Saldo dos próximos dias</a>: em que data a conta aperta, com semanas de antecedência.</li>
+          <li><a href="/docs/planejamento/relatorios/">Relatórios</a> com exportação em CSV e PDF.</li>
+        </ul>
+
+        <h2>Como trocar {art.o} {alt.nome} pelo Monnif</h2>
         <ol>
           <li>
             <a href={CRIAR_CONTA(`alternativa-${alt.slug}`)} target="_blank" rel="noopener">Crie a conta grátis</a>
@@ -149,10 +205,12 @@ const dados = grafo(
 
         <div class="note">
           <p>
-            Informações do {alt.nome} conferidas em {data}, em
+            Informações {art.do} {alt.nome} conferidas em {data}, em
             {/* Numa linha só: quebra de linha dentro do fragmento vira espaço antes do ponto. */}
-            {alt.fontes.map((f, i) => <>{i > 0 && " e "}<a href={f} target="_blank" rel="nofollow noopener">{fonte(f, alt.fontes[i - 1])}</a></>)}. Planos e preços mudam; esta página é do Monnif. A comparação dos dez
-            apps de finanças com WhatsApp lado a lado está em
+            {alt.fontes.map((f, i) => <>{i > 0 && " e "}<a href={f} target="_blank" rel="nofollow noopener">{fonte(f, alt.fontes[i - 1])}</a></>)}. Planos e preços mudam; esta página é do Monnif, e os
+            seis critérios são os nossos. A lista geral está em
+            <a href="/blog/melhores-apps-financeiros-do-brasil/">os 20 melhores apps financeiros do Brasil</a>, e
+            a dos apps com WhatsApp em
             <a href="/blog/melhores-apps-financeiros-whatsapp/">os 10 melhores apps financeiros grátis com WhatsApp</a>.
           </p>
         </div>
@@ -162,7 +220,7 @@ const dados = grafo(
           {outras.map((o, i) => (
             <>
               {i > 0 && " · "}
-              <a href={`/alternativa-ao/${o.slug}/`}>Alternativa ao {o.nome}</a>
+              <a href={`/alternativa-ao/${o.slug}/`}>Alternativa {artigo(o).ao} {o.nome}</a>
             </>
           ))}
         </p>
@@ -187,7 +245,7 @@ const dados = grafo(
   </section>
 
   <Cta
-    titulo={`Saindo do ${alt.nome}?`}
+    titulo={`Saindo ${art.do} ${alt.nome}?`}
     destaque="O Monnif é grátis no WhatsApp."
     texto="Crie a conta, vincule o seu número e mande o primeiro gasto. Grátis, sem cartão de crédito."
     botao="Criar conta grátis"

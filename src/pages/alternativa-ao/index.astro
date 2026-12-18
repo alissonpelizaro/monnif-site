@@ -1,14 +1,18 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Cta from "../../components/Cta.astro";
-import { ALTERNATIVAS } from "../../data/alternativas";
+import { ALTERNATIVAS, artigo, cumpre } from "../../data/alternativas";
 import { SITE, grafo, lista, migalha } from "../../data/seo";
+
+// O placar sai dos dados: se um app mudar de plano, a frase muda junto.
+const ativos = ALTERNATIVAS.filter((a) => !a.encerrado);
+const melhorPlacar = Math.max(...ativos.map((a) => cumpre(a.linhas)));
 
 const dados = grafo(
   {
     ...lista(
       "Alternativas a apps de finanças",
-      ALTERNATIVAS.map((a) => ({ nome: `Alternativa ao ${a.nome}`, url: `/alternativa-ao/${a.slug}/` })),
+      ALTERNATIVAS.map((a) => ({ nome: `Alternativa ${artigo(a).ao} ${a.nome}`, url: `/alternativa-ao/${a.slug}/` })),
     ),
     "@id": `${SITE}/alternativa-ao/#lista`,
   },
@@ -18,7 +22,7 @@ const dados = grafo(
 
 <Base
   title="Alternativas aos apps de finanças com WhatsApp — Monnif"
-  description="AppBolso, FinWapp, Finnly, OIKO, Jota, Mobills, Organizze e outros, comparados com o Monnif: o que cada um cobra e o que no Monnif é grátis no WhatsApp."
+  description={`Mobills, Organizze, AppBolso, Noh, Pierre, YNAB e mais: ${ALTERNATIVAS.length} apps de finanças comparados com o Monnif, com preço, fonte e data de cada informação.`}
 >
   <script type="application/ld+json" is:inline slot="head" set:html={JSON.stringify(dados)} />
 
@@ -37,15 +41,24 @@ const dados = grafo(
   <section style="padding-top:0">
     <div class="wrap">
       <div class="prose">
+        <p>
+          São {ativos.length} apps ativos, olhados pelos mesmos seis critérios:
+          WhatsApp no grátis, uso a dois, cartão de crédito, onde roda, acesso ao
+          banco e preço. <strong>O Monnif cumpre os seis no plano grátis. Nenhum
+          outro passa de {melhorPlacar}.</strong> Os critérios são nossos e estão
+          abertos em cada página, para você conferir.
+        </p>
         <ul>
           {ALTERNATIVAS.map((a) => (
             <li>
-              <a href={`/alternativa-ao/${a.slug}/`}><strong>Alternativa ao {a.nome}</strong></a>
+              <a href={`/alternativa-ao/${a.slug}/`}><strong>Alternativa {artigo(a).ao} {a.nome}</strong></a>
               — {a.lacuna}
             </li>
           ))}
         </ul>
         <p>
+          O ranking geral está em
+          <a href="/blog/melhores-apps-financeiros-do-brasil/">os 20 melhores apps financeiros do Brasil</a>.
           Os dez apps com WhatsApp lado a lado, numa tabela só, estão em
           <a href="/blog/melhores-apps-financeiros-whatsapp/">os 10 melhores apps financeiros grátis com WhatsApp</a>.
           Planilha, apps e Monnif por critério, em

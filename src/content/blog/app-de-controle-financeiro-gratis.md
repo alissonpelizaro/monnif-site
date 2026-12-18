@@ -36,7 +36,8 @@ está devendo — é um dos perfis mais valiosos que existem.
 ### Teste disfarçado de grátis
 
 Sete ou catorze dias, e o cartão de crédito pedido no cadastro "só para confirmar". Isso não é
-plano grátis, é vitrine com cobrança automática no fim. O teste é simples: se o cadastro pede
+plano grátis, é vitrine com cobrança automática no fim — o prazo de cada app está em
+[teste grátis não é plano grátis](/blog/teste-gratis-nao-e-gratis/). O teste é simples: se o cadastro pede
 cartão, não é grátis.
 
 ### Grátis com limite
@@ -88,7 +89,8 @@ Para o WhatsApp, a pergunta é se ele está no grátis e qual é a cota de mensa
 de dez apps do mercado está em
 [os 10 melhores apps financeiros grátis com WhatsApp](/blog/melhores-apps-financeiros-whatsapp/). E, antes de
 vincular o número, as perguntas de segurança de
-[controle financeiro pelo WhatsApp](/blog/controle-financeiro-pelo-whatsapp/).
+[controle financeiro pelo WhatsApp](/blog/controle-financeiro-pelo-whatsapp/). A lista além do WhatsApp está em
+[os 10 melhores apps gratuitos para controle financeiro](/blog/melhores-apps-gratis-controle-financeiro/).
 
 ## Quando vale pagar
 
