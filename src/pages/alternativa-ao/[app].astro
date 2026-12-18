@@ -18,6 +18,11 @@ const data = new Date(`${alt.conferido}T12:00:00`).toLocaleDateString("pt-BR", {
   year: "numeric",
 });
 
+/** "jota.ai"; a segunda fonte do mesmo site ganha o caminho: "jota.ai/planos". */
+const site = (u: string) => new URL(u).hostname.replace(/^www\./, "");
+const fonte = (u: string, anterior?: string) =>
+  anterior && site(anterior) === site(u) ? `${site(u)}${new URL(u).pathname.replace(/\/$/, "")}` : site(u);
+
 const duvidas = [
   {
     pergunta: `Qual a melhor alternativa grátis ao ${alt.nome}?`,
@@ -145,12 +150,8 @@ const dados = grafo(
         <div class="note">
           <p>
             Informações do {alt.nome} conferidas em {data}, em
-            {alt.fontes.map((f, i) => (
-              <>
-                {i > 0 && " e "}
-                <a href={f} target="_blank" rel="nofollow noopener">{new URL(f).hostname.replace(/^www\./, "")}</a>
-              </>
-            ))}. Planos e preços mudam; esta página é do Monnif. A comparação dos dez
+            {/* Numa linha só: quebra de linha dentro do fragmento vira espaço antes do ponto. */}
+            {alt.fontes.map((f, i) => <>{i > 0 && " e "}<a href={f} target="_blank" rel="nofollow noopener">{fonte(f, alt.fontes[i - 1])}</a></>)}. Planos e preços mudam; esta página é do Monnif. A comparação dos dez
             apps de finanças com WhatsApp lado a lado está em
             <a href="/blog/melhores-apps-financeiros-whatsapp/">os 10 melhores apps financeiros grátis com WhatsApp</a>.
           </p>
