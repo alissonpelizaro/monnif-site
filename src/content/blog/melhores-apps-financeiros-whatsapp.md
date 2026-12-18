@@ -37,7 +37,8 @@ Cada app foi olhado pelas mesmas cinco perguntas, nesta ordem de peso:
    [app de controle financeiro grátis](/blog/app-de-controle-financeiro-gratis/).
 
 Ficaram de fora os apps em que o lançamento acontece só dentro do app. A lista é sobre anotar
-pelo WhatsApp.
+pelo WhatsApp; a geral, com todos, está em
+[os 20 melhores apps financeiros do Brasil](/blog/melhores-apps-financeiros-do-brasil/).
 
 ## Os 10, lado a lado
 

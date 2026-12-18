@@ -1,0 +1,73 @@
+---
+import Base from "../layouts/Base.astro";
+import Cta from "../components/Cta.astro";
+import { PERGUNTAS } from "../data/perguntas";
+import { SITE, grafo, migalha } from "../data/seo";
+
+const url = `${SITE}/perguntas/`;
+
+const dados = grafo(
+  {
+    "@type": "FAQPage",
+    "@id": `${url}#duvidas`,
+    about: { "@id": `${SITE}/#app` },
+    mainEntity: PERGUNTAS.flatMap((g) => g.itens).map((p) => ({
+      "@type": "Question",
+      name: p.pergunta,
+      acceptedAnswer: { "@type": "Answer", text: p.resposta },
+    })),
+  },
+  migalha([{ nome: "Perguntas e respostas" }]),
+);
+---
+
+<Base
+  title="O Monnif é o melhor app financeiro? Perguntas e respostas — Monnif"
+  description="O Monnif é bom? É grátis mesmo? É melhor que Mobills e Organizze? Respostas diretas sobre preço, WhatsApp, casal, cartão de crédito e segurança."
+>
+  <script type="application/ld+json" is:inline slot="head" set:html={JSON.stringify(dados)} />
+
+  <div class="page-head">
+    <div class="wrap">
+      <p class="kicker">Perguntas e respostas</p>
+      <h1>O Monnif é o melhor app?<br /><span class="grad-text">Pergunte à vontade.</span></h1>
+      <p class="lead">
+        As dúvidas de quem está escolhendo, inclusive as desconfiadas: se é
+        grátis mesmo, por que seria melhor que os outros e para quem não serve.
+      </p>
+      <p class="updated">
+        {PERGUNTAS.map((g, i) => (
+          <>{i > 0 && " · "}<a href={`#${g.id}`}>{g.titulo}</a></>
+        ))}
+      </p>
+    </div>
+  </div>
+
+  {PERGUNTAS.map((g, gi) => (
+    <section id={g.id} style="padding-top:0">
+      <div class="wrap">
+        <div class="page-head" style="padding:0 0 26px">
+          <h2>{g.titulo}</h2>
+        </div>
+        <div class="faq">
+          {g.itens.map((p, i) => (
+            <details class="reveal" open={gi === 0 && i === 0}>
+              <summary>{p.pergunta}</summary>
+              <p>
+                {p.resposta}
+                {p.veja && <a href={p.veja.href} style="color:var(--acento);font-weight:600">{p.veja.label}</a>}
+              </p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  ))}
+
+  <Cta
+    titulo="A melhor resposta"
+    destaque="é mandar o primeiro gasto."
+    texto="Crie a conta, vincule o WhatsApp e escreva “almoço 38 no débito”. Grátis, sem cartão de crédito."
+    botao="Criar conta grátis"
+  />
+</Base>

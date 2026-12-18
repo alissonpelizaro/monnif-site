@@ -20,7 +20,8 @@ O Monnif é grátis, não expira, não é teste de 14 dias e não pede cartão d
 cadastro. Você cria a conta e usa pelo tempo que quiser.
 
 E ele inclui as partes que costumam ser exatamente o que fica atrás do paywall nos
-concorrentes: o assistente no WhatsApp, por mensagem ou áudio; a conta compartilhada,
+concorrentes — [quanto eles cobram](/blog/quanto-custa-um-app-financeiro/) está em outro
+texto: o assistente no WhatsApp, por mensagem ou áudio; a conta compartilhada,
 com duas pessoas; cartões com fatura, contas fixas e compras parceladas; relatórios com
 exportação.
 

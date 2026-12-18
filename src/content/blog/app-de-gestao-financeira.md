@@ -194,4 +194,5 @@ conforto: mais espaço, importação de extrato, leitura de cupom por foto.
 Você não precisa do app com mais recursos. Precisa do app que você ainda vai estar abrindo
 em março — e isso se decide no atrito de lançar, não na tela de relatório.
 
-Escolha pelo segundo mês.
+Escolha pelo segundo mês. Os nomes, pontuados por critério, estão em
+[os 20 melhores apps financeiros do Brasil](/blog/melhores-apps-financeiros-do-brasil/).

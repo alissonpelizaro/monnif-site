@@ -13,7 +13,7 @@ import path from "node:path";
 import satori from "satori";
 import sharp from "sharp";
 import { RECURSOS } from "../src/data/recursos.ts";
-import { ALTERNATIVAS } from "../src/data/alternativas.ts";
+import { ALTERNATIVAS, artigo } from "../src/data/alternativas.ts";
 
 const RAIZ = new URL("..", import.meta.url).pathname;
 const SAIDA = path.join(RAIZ, "public/og");
@@ -61,6 +61,7 @@ const paginas = [
   { caminho: "/docs/", titulo: "Como usar o Monnif", etiqueta: "Passo a passo" },
   { caminho: "/blog/", titulo: "Dinheiro explicado sem enrolação", etiqueta: "Blog" },
   { caminho: "/comparar/", titulo: "Planilha, app ou Monnif?", etiqueta: "Comparar" },
+  { caminho: "/perguntas/", titulo: "O Monnif é o melhor app financeiro? Pergunte.", etiqueta: "Perguntas e respostas" },
   { caminho: "/para/casal/", titulo: "O dinheiro é de dois. A conta também.", etiqueta: "Para casais" },
   { caminho: "/para/saber-onde-o-dinheiro-vai/", titulo: "O dinheiro não some. Ele sai em pedaços pequenos.", etiqueta: "Para onde vai o meu dinheiro" },
   { caminho: "/manifesto/", titulo: "No que a Monnif acredita", etiqueta: "Nossa história" },
@@ -70,7 +71,7 @@ const paginas = [
   { caminho: "/termos/", titulo: "Termos de Uso", etiqueta: "Legal" },
   ...RECURSOS.map((r) => ({ caminho: `/recursos/${r.slug}/`, titulo: r.chamada, etiqueta: r.titulo })),
   { caminho: "/alternativa-ao/", titulo: "Alternativas aos apps de finanças", etiqueta: "Comparar" },
-  ...ALTERNATIVAS.map((a) => ({ caminho: `/alternativa-ao/${a.slug}/`, titulo: `Alternativa ao ${a.nome}: o Monnif, grátis no WhatsApp`, etiqueta: "Comparar" })),
+  ...ALTERNATIVAS.map((a) => ({ caminho: `/alternativa-ao/${a.slug}/`, titulo: `Alternativa ${artigo(a).ao} ${a.nome}: o Monnif, grátis no WhatsApp`, etiqueta: "Comparar" })),
   ...markdowns(path.join(RAIZ, "src/content/blog"), "/blog/").map((p) => ({ ...p, etiqueta: "Blog" })),
   ...markdowns(path.join(RAIZ, "src/content/docs"), "/docs/").map((p) => ({ ...p, etiqueta: "Como usar" })),
 ];
