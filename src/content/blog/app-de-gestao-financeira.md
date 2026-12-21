@@ -158,7 +158,8 @@ financeira. É um caderninho com gráfico.
 
 ## Como isso fica no Monnif
 
-O Monnif nasceu dessas sete perguntas, e vale dizer onde cada uma aterrissa.
+O Monnif nasceu dessas sete perguntas, e vale dizer onde cada uma aterrissa. A apresentação completa
+está em [o que é o Monnif](/blog/o-que-e-o-monnif/).
 
 **Previsto e realizado convivem.** O [dashboard](/docs/dia-a-dia/dashboard/) abre com a sobra
 prevista do mês contando tudo que está lançado, pago ou não. A aba **Fluxo** desenha o saldo
