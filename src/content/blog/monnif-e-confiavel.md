@@ -51,7 +51,8 @@ apaga. A senha é guardada de um jeito que nem a nossa equipe consegue ler.
 ## 7. Quem está por trás
 
 Uma empresa brasileira, identificada no rodapé deste site, com política de privacidade, termos de
-uso e um e-mail lido por gente: contato@monnif.com. A página de
+uso e um e-mail lido por gente: contato@monnif.com. Quantas pessoas já usam está em
+[Monnif em números](/blog/monnif-em-numeros/). A página de
 [segurança](/seguranca/) também lista o que ainda não temos, porque promessa sem limite é mau
 sinal.
 

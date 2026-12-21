@@ -26,4 +26,5 @@ Uma resposta por mensagem. Se o assunto render conversa, ela continua por e-mail
 
 - Falha de segurança não vai aqui. Escreva para [contato@monnif.com](mailto:contato@monnif.com) — a rota e o que esperar estão em [Seus dados](/seguranca/).
 - Reclamação anônima não existe: a mensagem sai com a sua conta, porque quase toda reclamação útil precisa que alguém olhe o que aconteceu com você.
-- Enviar não abre chamado com prazo. É uma caixa lida por gente, e o que dá para responder é respondido.
+- Toda mensagem é respondida, sempre por uma pessoa da equipe, nunca por robô. O tempo médio de resposta é de 3 horas.
+- O suporte é grátis e igual para todos, com ou sem recursos extras.

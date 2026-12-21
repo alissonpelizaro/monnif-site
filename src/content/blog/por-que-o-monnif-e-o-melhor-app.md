@@ -56,7 +56,8 @@ define o teto do mercado e responde quanto ainda cabe nele. Tudo o que faz apare
 ## 7. O grátis não é isca
 
 Sem prazo, sem cartão no cadastro, sem anúncio e sem venda de dados. Os extras pagos são volume e
-conforto, como foto de cupom e mais cartões. O controle do mês não depende deles.
+conforto, como foto de cupom e mais cartões. O controle do mês não depende deles. A prova item por
+item está em [o melhor app de gestão financeira gratuito](/blog/melhor-app-de-gestao-financeira-gratuito/).
 
 ## Os sete motivos, lado a lado
 

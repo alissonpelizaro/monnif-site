@@ -27,6 +27,6 @@ Quem cria a conta é o **Dono**. Ao convidar outras pessoas, você define o pape
 
 ## Bom saber
 
-- Criar conta nova não custa nada e não tem limite prático.
+- O Monnif é grátis para sempre: ninguém é obrigado a pagar para continuar usando. O grátis inclui duas contas financeiras; ter mais do que isso é um recurso extra, opcional.
 - Uma conta recém-criada já vem com categorias e carteira padrão, igual à primeira.
 - Excluir uma conta apaga os lançamentos dela para todos os participantes. Não há desfazer.
