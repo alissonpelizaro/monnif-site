@@ -148,7 +148,8 @@ dinheiro do imposto vai para a carteira dele no dia em que o cliente paga, e o q
 depois disso é que é receita.
 
 Vale a mesma disciplina para quem tem CNPJ: o dinheiro da empresa não é o seu, e a mistura
-das duas contas é o que faz o pró-labore virar um número que ninguém sabe dizer.
+das duas contas é o que faz o pró-labore virar um número que ninguém sabe dizer. Do lado da empresa, o
+assunto é [fluxo de caixa](/blog/fluxo-de-caixa-para-pequenos-negocios/).
 
 ## Como isso fica no Monnif
 

@@ -19,7 +19,7 @@ lista para atualizar à mão.
   title: "Termo de busca: a promessa do texto"
   description: "Até ~155 caracteres. É o snippet do Google."
   date: 2026-10-09        # sem aspas; define ordem, sitemap lastmod e "leia também"
-  tag: "Finanças pessoais" # ou "Guia do app" ou "Bastidores" — enum, outro valor quebra o build
+  tag: "Finanças pessoais" # ou "Pequenos negócios", "Guia do app", "Bastidores" — enum, outro valor quebra o build
   capa: "https://images.unsplash.com/photo-<id>?auto=format&fit=crop&w=1600&h=900&q=70"
   ---
   ```

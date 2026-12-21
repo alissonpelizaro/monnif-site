@@ -24,7 +24,7 @@ const blog = defineCollection({
     /** Última revisão de conteúdo. Vira `dateModified` e o `lastmod` do sitemap. */
     atualizado: z.coerce.date().optional(),
     /** Um assunto só por post — vira a etiqueta na listagem. */
-    tag: z.enum(["Finanças pessoais", "Guia do app", "Bastidores"]),
+    tag: z.enum(["Finanças pessoais", "Pequenos negócios", "Guia do app", "Bastidores"]),
     /** Sobe o post para o topo da listagem, em destaque. */
     destaque: z.boolean().default(false),
     /** Imagem de topo do post. URL do CDN do Unsplash. */
