@@ -1028,12 +1028,12 @@ html:has(.drawer[open]) { overflow: hidden; }
 .doc-body th, .doc-body td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
 .doc-body th { font-size: 0.74rem; letter-spacing: 0.06em; text-transform: uppercase; }
 .doc-body td { color: var(--muted); }
-.doc-body blockquote {
+.doc-body blockquote, .prose blockquote {
   background: color-mix(in oklch, var(--card) 55%, transparent);
   border: 1px solid var(--border); border-left: 3px solid var(--grad-a);
   border-radius: 14px; padding: 16px 18px; margin: 0 0 20px;
 }
-.doc-body blockquote p:last-child { margin-bottom: 0; }
+.doc-body blockquote p:last-child, .prose blockquote p:last-child { margin-bottom: 0; }
 
 /* "Peça ao assistente" */
 .doc-peca {
