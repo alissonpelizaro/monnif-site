@@ -2,7 +2,7 @@
 title: "O melhor app financeiro para autônomo e MEI que mistura tudo"
 description: "Antes de emitir relatório, separe os bolsos. O que o melhor app financeiro para autônomo e MEI precisa ter e como o Monnif separa casa e trabalho de graça."
 date: 2026-12-18
-tag: "Finanças pessoais"
+tag: "Pequenos negócios"
 capa: "https://images.unsplash.com/photo-1758522484646-c8694d1784fa?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
 
@@ -46,7 +46,8 @@ o buraco entre um cliente e outro, que é o assunto de
 
 Não emite nota, não calcula imposto, não controla estoque e não gera a declaração anual do MEI. Ele
 mostra quanto entrou, quanto saiu e quanto sobra. Para quem trabalha sozinho, é a parte que falta quase
-sempre.
+sempre. A conta completa, com custo e preço, está em
+[como saber se o seu negócio dá lucro](/blog/como-saber-se-o-negocio-da-lucro/).
 
 ## O salário que você se paga
 

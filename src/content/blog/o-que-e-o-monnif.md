@@ -134,6 +134,9 @@ um nome específico ao lado do Monnif, procure em [alternativas](/alternativa-ao
 **Para quem tem renda variável.** Receita prevista e receita recebida são coisas diferentes no app, e
 [o mês fraco aparece antes](/blog/renda-que-muda-todo-mes/).
 
+**Para quem toca um negócio pequeno.** O caixa do trabalho ganha uma conta à parte, com o próprio
+WhatsApp, como mostra [controle financeiro para pequenos negócios](/blog/controle-financeiro-para-pequenos-negocios/).
+
 **Para quem não quer entregar o banco a ninguém.** Não existe conexão bancária para autorizar.
 
 ## O que o Monnif não faz

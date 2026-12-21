@@ -66,7 +66,9 @@ lançamento, convidar pessoas e ajustar saldo continuam sendo feitos só dentro 
 ## Como começar
 
 Vincule o primeiro número em Preferências → Assistente, escolha a conta, e repita para o
-segundo. O [passo a passo completo](/docs/assistente/whatsapp/) está na documentação.
+segundo. O [passo a passo completo](/docs/assistente/whatsapp/) está na documentação, e o que anotar
+do lado da empresa está em
+[controle financeiro para pequenos negócios](/blog/controle-financeiro-para-pequenos-negocios/).
 
 Depois disso, a pergunta "esse gasto era da empresa ou da casa?" para de aparecer no fim
 do mês — porque foi respondida no momento em que o gasto aconteceu, pelo celular que

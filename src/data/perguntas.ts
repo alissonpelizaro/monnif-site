@@ -62,6 +62,12 @@ export const PERGUNTAS: { id: string; titulo: string; itens: Pergunta[] }[] = [
         veja: { href: "/blog/controle-financeiro-sem-conectar-o-banco/", label: "O que se perde e o que se ganha sem conectar" },
       },
       {
+        pergunta: "Dá para usar o Monnif no controle financeiro do meu negócio?",
+        resposta:
+          "Dá, de graça, se você é autônomo, MEI ou tem um negócio pequeno. Crie uma conta financeira só para ele, separada da pessoal, e lance vendas e despesas pelo WhatsApp. O Monnif controla entradas, saídas, vencimentos e saldo previsto. Não emite nota, não cobra cliente, não controla estoque e não calcula imposto.",
+        veja: { href: "/blog/controle-financeiro-para-pequenos-negocios/", label: "Controle financeiro para pequenos negócios" },
+      },
+      {
         pergunta: "Qual é o melhor app financeiro do Brasil em 2026?",
         resposta:
           "Na nossa lista de 20 apps, o Monnif fica em primeiro, por ser o único com WhatsApp por texto e áudio, conta a dois, cartão com fatura e parcelas e app nas duas lojas e na web, tudo no plano grátis e sem prazo.",
