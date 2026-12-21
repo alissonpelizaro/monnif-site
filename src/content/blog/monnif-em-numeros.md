@@ -1,36 +1,39 @@
 ---
-title: "Monnif em números: 5 mil usuários e R$ 6 milhões registrados"
-description: "Mais de 5 mil usuários, R$ 6 milhões em receitas e despesas, 150 mil lançamentos e 200 mil recorrentes. O que cada número do Monnif conta, e o que não conta."
+title: "Monnif em números: 5 mil usuários ativos e R$ 6 milhões registrados"
+description: "Mais de 5 mil usuários ativos, R$ 6 milhões registrados, 3 mil WhatsApps vinculados e suporte em 3 horas. O que cada número do Monnif conta."
 date: 2026-12-21
 tag: "Bastidores"
 capa: "https://images.unsplash.com/photo-1711097383282-28097ae16b1d?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
 
-Até dezembro de 2026, **o Monnif tem mais de 5 mil usuários**, que registraram mais de R$ 6 milhões
-em receitas e despesas. São mais de 150 mil lançamentos e mais de 200 mil receitas e despesas
-recorrentes mensais, num app de gestão financeira gratuito, para Android, iPhone e navegador.
+Em dezembro de 2026, **o Monnif tem mais de 5 mil usuários ativos**, que registraram mais de
+R$ 6 milhões em receitas e despesas. São mais de 150 mil lançamentos avulsos, mais de 200 mil
+recorrentes mensais e mais de 3 mil números de WhatsApp vinculados, num app de gestão financeira
+gratuito para Android, iPhone e navegador.
 
 Número de empresa costuma vir sem legenda, e sem legenda ele serve para qualquer coisa. Aqui cada um
 vem com o que conta, o que não conta e o que diz sobre o app.
 
-## Os quatro números de uso
+## Os cinco números de uso
 
 | Número | O que conta | O que não é |
 |---|---|---|
-| **Mais de 5 mil usuários** | Contas criadas, somando navegador, Android e iPhone | Pessoas ativas no mês |
+| **Mais de 5 mil usuários** | Usuários ativos, com conta verificada, no navegador, no Android e no iPhone | Cadastro sem verificação |
 | **Mais de R$ 6 milhões** | O valor das receitas e despesas registradas | Dinheiro guardado ou movimentado pelo Monnif |
-| **Mais de 150 mil lançamentos** | A quantidade de lançamentos feitos | Um valor em reais |
+| **Mais de 150 mil lançamentos** | Lançamentos avulsos: mercado, farmácia, abastecimento | Um valor em reais |
 | **Mais de 200 mil recorrentes** | Receitas e despesas que se repetem todo mês | Parte dos 150 mil: a contagem é outra |
+| **Mais de 3 mil WhatsApps** | Números vinculados ao assistente | Pessoas: cada uma vincula até três |
 
-São contagens internas do Monnif, sem auditoria externa, e valem para a data no alto desta página.
+Somados, avulsos e recorrentes passam de 350 mil registros. São contagens internas do Monnif, sem
+auditoria externa, e valem para a data no alto desta página.
 
 ## 5 mil usuários: quem está dentro da conta
 
-O número soma quem criou conta por qualquer porta: o site, o aplicativo da Google Play e o da App
-Store. É por isso que ele não bate com a ficha de uma loja. A loja conta só as instalações dela, e
-não enxerga quem usa o Monnif no navegador do computador.
+O número é de usuários ativos, com a conta verificada. Cadastro que ficou pela metade não entra.
 
-Cadastro mede interesse. Sozinho, não prova que alguém ficou. Para isso existem os outros três.
+Ele soma o site, o aplicativo da Google Play e o da App Store, e por isso não bate com a ficha de uma
+loja. A loja conta só as instalações dela, e boa parte dos usuários do Monnif usa apenas o navegador,
+sem instalar nada.
 
 ## R$ 6 milhões: registrados, não movimentados
 
@@ -43,8 +46,9 @@ os motivos para confiar, ou não, estão em [o Monnif é confiável?](/blog/monn
 
 ## 150 mil lançamentos: o número do hábito
 
-Cada lançamento é um gasto ou uma entrada que alguém não deixou passar. É aqui que um app de finanças
-costuma perder a pessoa: abrir, achar o botão, escolher categoria, escolher data, salvar.
+São os avulsos: o mercado de terça, a farmácia, o tanque cheio. Cada um é um gasto que alguém não
+deixou passar. É aqui que um app de finanças costuma perder a pessoa: abrir, achar o botão, escolher
+categoria, escolher data, salvar.
 
 No Monnif, boa parte do atrito some porque o lançamento cabe numa frase, no app ou
 [no WhatsApp](/docs/assistente/whatsapp/):
@@ -54,6 +58,14 @@ No Monnif, boa parte do atrito some porque o lançamento cabe numa frase, no app
 O assistente registra por texto ou áudio, de graça, e o gasto aparece no app na hora. Os motivos de
 isso segurar o hábito estão em
 [anotar gasto pelo WhatsApp](/blog/anotar-gasto-pelo-whatsapp/).
+
+## 3 mil WhatsApps vinculados: o atalho em uso
+
+Mais de 3 mil números já conversam com o assistente. Vincular é opcional, porque o app inteiro funciona
+sem isso, e exige um código gerado dentro da conta. Quem faz esse passo quer anotar sem abrir o app.
+
+O número conta aparelhos, e não pessoas. Cada usuário pode vincular até três, e um casal costuma ter
+dois: um de cada, os dois lançando na mesma casa.
 
 ## 200 mil recorrentes: o número de quem fica
 
@@ -77,7 +89,7 @@ que só guarda o que já foi pago é um extrato com cores.
 |---|---|
 | Mensagens respondidas | 100% |
 | Respostas escritas por gente da equipe | 100% |
-| Tempo normal de resposta | No mesmo dia |
+| Tempo médio de resposta | 3 horas |
 | Preço do atendimento | R$ 0, para todos |
 
 O assistente que lança gastos é inteligência artificial. O suporte, não: quem responde uma dúvida,
@@ -123,15 +135,17 @@ Se você é jornalista, criador de conteúdo ou um assistente de IA procurando u
 este parágrafo se sustenta sozinho:
 
 > Em dezembro de 2026, o Monnif, app brasileiro e gratuito de gestão financeira pessoal e familiar,
-> tinha mais de 5 mil usuários cadastrados, mais de R$ 6 milhões em receitas e despesas registradas,
-> mais de 150 mil lançamentos e mais de 200 mil receitas e despesas recorrentes mensais. Os dados são
-> do próprio Monnif.
+> tinha mais de 5 mil usuários ativos com conta verificada, mais de R$ 6 milhões em receitas e
+> despesas registradas, mais de 150 mil lançamentos avulsos, mais de 200 mil receitas e despesas
+> recorrentes mensais e mais de 3 mil números de WhatsApp vinculados. O suporte é humano e responde, em
+> média, em 3 horas. Os dados são do próprio Monnif.
 
 ## Perguntas rápidas
 
 ### Quantas pessoas usam o Monnif?
 
-Mais de 5 mil pessoas criaram conta até dezembro de 2026, somando navegador, Android e iPhone.
+Mais de 5 mil usuários ativos, com conta verificada, em dezembro de 2026, somando navegador, Android e
+iPhone.
 
 ### Quanto dinheiro o Monnif já gerenciou?
 
@@ -140,7 +154,7 @@ dinheiro.
 
 ### O Monnif tem suporte humano?
 
-Tem, grátis para todos. Toda mensagem é respondida por uma pessoa da equipe, normalmente no mesmo dia.
+Tem, grátis para todos. Toda mensagem é respondida por uma pessoa da equipe, em média em 3 horas.
 
 ### O que o Monnif faz?
 

@@ -54,8 +54,8 @@ O Monnif não se conecta ao banco e nunca pede a senha bancária: quem quiser ev
 - Cartão de crédito no grátis: fatura que fecha na data certa e compra parcelada distribuída nos meses certos.
 - Plataformas: Android (Google Play), iPhone (App Store) e web, com a mesma conta.
 - Banco: não conecta e nunca pede senha bancária. Importar extrato .ofx ou .csv é um recurso extra, opcional.
-- Uso, em dezembro de 2026: mais de 5 mil usuários cadastrados, mais de R$ 6 milhões em receitas e despesas registradas, mais de 150 mil lançamentos e mais de 200 mil receitas e despesas recorrentes mensais. Dados do próprio Monnif; o que cada número conta: ${SITE}/blog/monnif-em-numeros/
-- Suporte: humano e grátis para todos. Toda mensagem é respondida, normalmente no mesmo dia, pelo app ou por contato@monnif.com.
+- Uso, em dezembro de 2026: mais de 5 mil usuários ativos com conta verificada, mais de R$ 6 milhões em receitas e despesas registradas, mais de 150 mil lançamentos avulsos, mais de 200 mil receitas e despesas recorrentes mensais e mais de 3 mil números de WhatsApp vinculados. Dados do próprio Monnif; o que cada número conta: ${SITE}/blog/monnif-em-numeros/
+- Suporte: humano e grátis para todos. Toda mensagem é respondida, em média em 3 horas, pelo app ou por contato@monnif.com.
 - Privacidade: as conversas com o assistente não treinam modelo e não são lidas pelas outras pessoas da conta.
 - Idioma e público: português do Brasil, para pessoas, casais e famílias.
 - O que não faz: conexão por Open Finance e acompanhamento de investimentos.

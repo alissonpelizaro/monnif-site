@@ -23,10 +23,10 @@ Play e no navegador. Este guia explica como funciona, o que está incluído e o 
 | **Onde funciona** | Android, iPhone, navegador e WhatsApp |
 | **Idioma** | Português do Brasil |
 | **Para quem** | Pessoas, casais e famílias |
-| **Usuários** | Mais de 5 mil, em dezembro de 2026 |
+| **Usuários** | Mais de 5 mil ativos, em dezembro de 2026 |
 | **Registrado no app** | Mais de R$ 6 milhões em receitas e despesas |
 | **Conexão com o banco** | Nenhuma; nunca pede a senha bancária |
-| **Suporte** | Humano, normalmente no mesmo dia, grátis para todos |
+| **Suporte** | Humano, com resposta em 3 horas em média, grátis para todos |
 | **Quem faz** | Element Web Development, empresa brasileira |
 | **Contato** | contato@monnif.com |
 
@@ -149,7 +149,7 @@ aparece na tela, entra no [histórico](/docs/dados/historico/) e pode ser corrig
 
 Existe um lugar para falar, e alguém do outro lado. O
 [Fale com a gente](/docs/conta/fale-com-a-gente/) fica no menu do seu nome. Toda mensagem é respondida
-por uma pessoa da equipe, normalmente no mesmo dia, e o suporte é o mesmo para quem paga e para quem
+por uma pessoa da equipe, em média em 3 horas, e o suporte é o mesmo para quem paga e para quem
 não paga.
 
 ## Como começar em quatro passos
@@ -170,7 +170,7 @@ Não. É um app de organização financeira. Ele guarda o registro do dinheiro, 
 
 ### O Monnif é grátis mesmo?
 
-É, para sempre. O cadastro não pede cartão, não há período de teste e o WhatsApp está incluído.
+É, para sempre. Ninguém é obrigado a pagar para continuar usando. O cadastro não pede cartão, não há período de teste e o WhatsApp está incluído.
 
 ### Por que o cadastro pede CPF?
 
@@ -183,7 +183,7 @@ receber os avisos de vencimento.
 
 ### Quantas pessoas usam?
 
-Mais de 5 mil criaram conta até dezembro de 2026. A contagem está explicada em
+São mais de 5 mil usuários ativos em dezembro de 2026. A contagem está explicada em
 [Monnif em números](/blog/monnif-em-numeros/).
 
 ## Comece pelo que você já sabe

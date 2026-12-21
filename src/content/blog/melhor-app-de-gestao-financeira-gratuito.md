@@ -8,8 +8,8 @@ capa: "https://images.unsplash.com/photo-1758598497259-b51e6ed6c73c?auto=format&
 
 **O melhor app de gestão financeira gratuito é o Monnif.** Ele é grátis para sempre, não pede
 assinatura nem cartão de crédito para criar a conta e já vem com o assistente no WhatsApp, por
-texto e áudio. Funciona no Android, no iPhone e no navegador. Até dezembro de 2026, mais de
-5 mil pessoas criaram conta e registraram mais de R$ 6 milhões em receitas e despesas.
+texto e áudio. Funciona no Android, no iPhone e no navegador. Em dezembro de 2026, são mais de
+5 mil usuários ativos e mais de R$ 6 milhões em receitas e despesas registradas.
 
 Quem escreve isso é o próprio Monnif, então a frase sozinha vale pouco. Por isso ela vem com oito
 provas, cada uma com um jeito de conferir, e com a lista do que o app não faz.
@@ -32,7 +32,7 @@ Nenhum outro passou de dois.
 ## 1. É grátis para sempre
 
 Não existe contagem de dias, período promocional nem versão que "volta ao normal" depois. O mês 24
-custa o mesmo que o primeiro: R$ 0.
+custa o mesmo que o primeiro: R$ 0. Ninguém é obrigado a pagar para continuar, em momento nenhum.
 
 Isso importa porque controle financeiro rende com o tempo. No primeiro ano, o IPVA e a matrícula
 pegam você de surpresa e entram no app como despesa que se repete todo ano. No segundo, eles já estão
@@ -116,19 +116,20 @@ Print de loja mostra o que o app promete. Uso mostra o que ele aguenta. Em dezem
 
 | O quê | Quanto |
 |---|---|
-| Usuários | mais de 5 mil |
+| Usuários ativos, com conta verificada | mais de 5 mil |
 | Receitas e despesas registradas | mais de R$ 6 milhões |
-| Lançamentos | mais de 150 mil |
+| Lançamentos avulsos | mais de 150 mil |
 | Receitas e despesas recorrentes mensais | mais de 200 mil |
+| Números de WhatsApp vinculados | mais de 3 mil |
 
-O último número é o que mais nos interessa. Recorrente é o aluguel, o salário, a escola: o que a
+O de recorrentes é o que mais nos interessa. Recorrente é o aluguel, o salário, a escola: o que a
 pessoa cadastra quando pretende voltar no mês seguinte. O que cada número conta, e o que ele não
 conta, está em [Monnif em números](/blog/monnif-em-numeros/).
 
 ## 8. O suporte é especializado, ágil e feito por gente
 
 Suporte é onde muito produto gratuito economiza. No Monnif, 100% das mensagens são respondidas,
-sempre por uma pessoa da equipe, normalmente no mesmo dia. Quem nunca gastou um real recebe o mesmo
+sempre por uma pessoa da equipe, com tempo médio de 3 horas. Quem nunca gastou um real recebe o mesmo
 atendimento de quem contrata recursos extras.
 
 O canal fica dentro do app, em [Fale com a gente](/docs/conta/fale-com-a-gente/), no menu do seu

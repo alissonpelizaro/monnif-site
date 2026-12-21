@@ -34,7 +34,7 @@ export const PERGUNTAS: { id: string; titulo: string; itens: Pergunta[] }[] = [
       {
         pergunta: "Quantas pessoas usam o Monnif?",
         resposta:
-          "Mais de 5 mil pessoas criaram conta até dezembro de 2026, somando navegador, Android e iPhone. Elas registraram mais de R$ 6 milhões em receitas e despesas, em mais de 150 mil lançamentos, e mantêm mais de 200 mil receitas e despesas recorrentes mensais.",
+          "Mais de 5 mil usuários ativos, com conta verificada, em dezembro de 2026, somando navegador, Android e iPhone. São mais de R$ 6 milhões em receitas e despesas registradas, mais de 150 mil lançamentos avulsos, mais de 200 mil recorrentes mensais e mais de 3 mil números de WhatsApp vinculados.",
         veja: { href: "/blog/monnif-em-numeros/", label: "O que cada número conta" },
       },
       {
@@ -76,7 +76,7 @@ export const PERGUNTAS: { id: string; titulo: string; itens: Pergunta[] }[] = [
       {
         pergunta: "O Monnif é grátis para sempre?",
         resposta:
-          "É. O grátis não expira, não é teste e não pede cartão de crédito no cadastro. Existem recursos extras, opcionais, para quem quer mais volume ou conforto.",
+          "É. O grátis não expira, não é teste e não pede cartão de crédito no cadastro. Ninguém é obrigado a pagar para continuar usando. Existem recursos extras, opcionais, para quem quer mais volume ou conforto.",
         veja: { href: "/blog/por-que-o-monnif-e-gratuito/", label: "Por que o Monnif é grátis" },
       },
       {
@@ -202,7 +202,7 @@ export const PERGUNTAS: { id: string; titulo: string; itens: Pergunta[] }[] = [
       {
         pergunta: "O Monnif tem suporte?",
         resposta:
-          "Tem, grátis e igual para todos. Toda mensagem é respondida por uma pessoa da equipe, nunca por robô, normalmente no mesmo dia. O canal é o Fale com a gente, dentro do app, ou contato@monnif.com.",
+          "Tem, grátis e igual para todos. Toda mensagem é respondida por uma pessoa da equipe, nunca por robô, com tempo médio de 3 horas. O canal é o Fale com a gente, dentro do app, ou contato@monnif.com.",
         veja: { href: "/docs/conta/fale-com-a-gente/", label: "Fale com a gente" },
       },
       {
