@@ -2,6 +2,7 @@
 title: "O melhor app de controle financeiro para Android em 2026"
 description: "Grátis, sem anúncio e com WhatsApp: três filtros para achar o melhor app de controle financeiro para Android, aplicados a 18 apps da Google Play."
 date: 2026-12-18
+atualizado: 2026-12-28
 tag: "Finanças pessoais"
 capa: "https://images.unsplash.com/photo-1480694313141-fce5e697ee25?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
@@ -31,7 +32,7 @@ Spendee, Splitwise, Toshl, Wallet e Monefy não citam WhatsApp. **Restam 4:**
 | App | WhatsApp no grátis | Segunda pessoa | Cartão com parcelas |
 |---|---|---|---|
 | **Monnif** | Texto e áudio | **Grátis** | **Sim** |
-| [AppBolso](/alternativa-ao/appbolso/) | Texto, áudio e foto | R$ 39,90/mês | Importa a fatura em PDF |
+| [AppBolso](/alternativa-ao/appbolso/) | Texto, áudio e foto | Num saldo só, R$ 39,90/mês | Sim; o plano não é informado |
 | [Jota](/alternativa-ao/jota/) | Texto, áudio e imagem, com limite diário | Não informa | Não cita parcelas |
 | [Ganhos e Gastos](/alternativa-ao/ganhos-e-gastos/) | 5 lançamentos | Não informa | Não informa |
 

@@ -147,6 +147,9 @@ const dados = grafo(
             : `Dos seis critérios da tabela, ele cumpre os seis no plano grátis. ${art.O} ${alt.nome} cumpre ${pontos === 0 ? "nenhum por inteiro" : pontos === 1 ? "um" : "dois"}.`}
         </p>
         <p>{alt.porque}</p>
+        {alt.duelo && (
+          <p>A comparação longa, situação por situação, está em <a href={alt.duelo}>Monnif ou {alt.nome}</a>.</p>
+        )}
 
         <h2>O que {art.o} {alt.nome} {alt.encerrado ? "oferecia" : "oferece"}</h2>
         <p>{alt.oferece}</p>

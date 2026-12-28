@@ -34,6 +34,8 @@ export interface Recurso {
    * JSON-LD — o formato que o buscador mostra numerado no resultado.
    */
   passos?: { titulo: string; itens: { nome: string; texto: string }[] };
+  /** O que cada entrada faz e em que plano está. Só o WhatsApp usa. */
+  tabela?: { titulo: string; cabeca: string[]; linhas: string[][] };
   /** Perguntas que aparecem no fim da página. */
   duvidas: { pergunta: string; resposta: string }[];
   /** Onde aprender a usar, na documentação. */
@@ -149,7 +151,51 @@ export const RECURSOS: Recurso[] = [
           "Excluir lançamento, convidar gente para a conta e ajustar saldo não acontecem por mensagem. Telefone é a única credencial deste canal, e um celular perdido não pode virar acesso para apagar o seu histórico.",
       },
     ],
+    tabela: {
+      titulo: "O que dá para mandar, e o que é grátis",
+      cabeca: ["Você manda", "O que acontece", "Plano"],
+      linhas: [
+        ["“almoço 38 no débito”", "Entende valor, categoria e forma de pagamento, e lança com a data de hoje", "Grátis"],
+        ["Um áudio", "Transcreve e lança como se você tivesse digitado", "Grátis"],
+        ["“geladeira 3.000 em 10x no cartão”", "Cria dez parcelas de R$ 300, cada uma na fatura certa", "Grátis"],
+        ["“caiu o salário, 4.200”", "Lança como receita", "Grátis"],
+        ["“quanto ainda posso gastar com mercado?”", "Responde com o número da sua conta", "Grátis"],
+        ["“paguei a fatura do Nubank”", "Quita a fatura inteira", "Grátis"],
+        ["Foto do cupom fiscal", "Lê estabelecimento, valor e data, e confirma antes de gravar", "Recurso extra, opcional"],
+        ["“apaga esse gasto”", "Não faz: exclusão só no app, com login", "Por segurança"],
+      ],
+    },
     duvidas: [
+      {
+        pergunta: "Quantos gastos dá para registrar de graça pelo WhatsApp?",
+        resposta:
+          "Não há um número de gastos por dia nem por mês. As mensagens usam a cota mensal do assistente, por pessoa, feita para o uso normal não esbarrar nela. Não é teste, não expira e não pede cartão.",
+      },
+      {
+        pergunta: "Como registrar um gasto pelo WhatsApp?",
+        resposta:
+          "Escreva ou fale como contaria para alguém: “mercado 180 no cartão”. Não há comando nem formato para decorar. O assistente responde com o que anotou, e o lançamento aparece no app na hora.",
+      },
+      {
+        pergunta: "E se ele errar o valor ou a categoria?",
+        resposta:
+          "Ele responde com o que entendeu, então o erro aparece na hora. Peça a correção na própria conversa, “era 48, não 38”, ou edite na tela do app. O histórico guarda a mudança. Só a exclusão exige entrar no app.",
+      },
+      {
+        pergunta: "Precisa conectar o banco para usar o WhatsApp?",
+        resposta:
+          "Não. O Monnif não se conecta a banco nenhum e nunca pede senha bancária. O gasto entra pela sua mensagem; quem quer trazer o histórico importa o extrato, um recurso extra, opcional.",
+      },
+      {
+        pergunta: "Qual a diferença para um bot que salva em planilha?",
+        resposta:
+          "O destino. Aqui a mensagem cai num app completo: entra na fatura do cartão, no orçamento da categoria e no saldo dos próximos dias, no Android, no iPhone e no navegador. Não existe uma lista paralela para conferir depois.",
+      },
+      {
+        pergunta: "Duas pessoas podem lançar na mesma conta pelo WhatsApp?",
+        resposta:
+          "Podem, de graça. Cada uma vincula o próprio número à conta da casa, e o que uma manda aparece para a outra com o nome de quem lançou.",
+      },
       {
         pergunta: "Preciso salvar algum contato ou instalar um robô?",
         resposta:
@@ -464,7 +510,8 @@ export const RECURSOS: Recurso[] = [
       },
       {
         pergunta: "Tem limite de pessoas?",
-        resposta: "Não. Casal, família inteira, sócios — quantas pessoas fizerem sentido.",
+        resposta:
+          "De graça, cada conta recebe duas pessoas, cada uma com o próprio acesso e o próprio WhatsApp. Incluir mais gente na mesma conta, como filhos ou sócios, é um recurso extra, opcional.",
       },
     ],
     docs: { href: "/docs/conta/usuarios/", label: "Como convidar pessoas" },

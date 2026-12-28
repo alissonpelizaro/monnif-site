@@ -2,6 +2,7 @@
 title: "Os 10 melhores apps gratuitos para controle financeiro em 2026"
 description: "Grátis de verdade ou grátis até o dia 10? Os 10 melhores apps gratuitos para controle financeiro, com o limite de cada plano e onde ele trava."
 date: 2026-12-18
+atualizado: 2026-12-28
 tag: "Finanças pessoais"
 capa: "https://images.unsplash.com/photo-1768839724098-d2541fe1311d?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
@@ -19,15 +20,15 @@ entre 16 e 18 de dezembro de 2026. Teste de 7 dias ficou de fora, e o motivo est
 | # | App | O que o grátis dá | Onde trava |
 |---|---|---|---|
 | 1 | **Monnif** | WhatsApp por texto e áudio, 2 pessoas, 2 cartões com fatura, orçamento, relatórios | Foto de cupom e importação de extrato são extras |
-| 2 | [AppBolso](/alternativa-ao/appbolso/) | WhatsApp por texto, áudio e foto | A segunda pessoa: R$ 39,90/mês |
-| 3 | [Calculando Riquezas](/alternativa-ao/calculando-riquezas/) | Painel com registro ilimitado | O WhatsApp: R$ 14,90/mês |
-| 4 | [Jota](/alternativa-ao/jota/) | Texto, áudio e imagem no WhatsApp | Limite de uso por dia; lê os seus bancos |
-| 5 | [Minhas Economias](/alternativa-ao/minhas-economias/) | Registro no app e na web | Não cita WhatsApp; anúncio na Google Play |
-| 6 | [FinWapp](/alternativa-ao/finwapp/) | 30 gastos por mês, em texto | Áudio, parcela e fatura: R$ 9,90/mês |
-| 7 | [Fynans](/alternativa-ao/fynans/) | 10 transações por mês | Cartão e lançamento ilimitado: R$ 20/mês |
-| 8 | [Ganhos e Gastos](/alternativa-ao/ganhos-e-gastos/) | App e 5 lançamentos no WhatsApp | WhatsApp ilimitado: R$ 20/mês |
-| 9 | [Monefy](/alternativa-ao/monefy/) | Registro manual no celular | Não cita WhatsApp, fatura nem parcela |
-| 10 | [Money Manager](/alternativa-ao/money-manager/) | Registro manual, até 10 ativos | Anúncio; não cita conta compartilhada |
+| 2 | [AppBolso](/alternativa-ao/appbolso/) | WhatsApp por texto, áudio e foto | Juntar o casal num saldo só: R$ 39,90/mês |
+| 3 | [AI Money](/alternativa-ao/ai-money/) | App com registro manual e 2 registros por dia no WhatsApp | WhatsApp sem limite: R$ 20,90/mês; anúncio |
+| 4 | [Calculando Riquezas](/alternativa-ao/calculando-riquezas/) | Painel com registro ilimitado | O WhatsApp: R$ 14,90/mês |
+| 5 | [Jota](/alternativa-ao/jota/) | Texto, áudio e imagem no WhatsApp | Limite de uso por dia; lê os seus bancos |
+| 6 | [Minhas Economias](/alternativa-ao/minhas-economias/) | Registro no app e na web | Não cita WhatsApp; anúncio na Google Play |
+| 7 | [FinWapp](/alternativa-ao/finwapp/) | 30 gastos por mês, em texto | Áudio, parcela e fatura: R$ 9,90/mês |
+| 8 | [Fynans](/alternativa-ao/fynans/) | 10 transações por mês | Cartão e lançamento ilimitado: R$ 20/mês |
+| 9 | [Ganhos e Gastos](/alternativa-ao/ganhos-e-gastos/) | App e 5 lançamentos no WhatsApp | WhatsApp ilimitado: R$ 20/mês |
+| 10 | [Monefy](/alternativa-ao/monefy/) | Registro manual no celular | Não cita WhatsApp, fatura nem parcela |
 
 A ordem segue a pontuação dos
 [20 melhores apps financeiros do Brasil](/blog/melhores-apps-financeiros-do-brasil/). O Splitwise

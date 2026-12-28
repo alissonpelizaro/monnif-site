@@ -1,13 +1,14 @@
 ---
-title: "Quanto custa um app financeiro? O preço de 23 apps em 12 meses"
-description: "De R$ 49,90 a R$ 599,90 por ano: o plano pago mais barato de 23 apps financeiros em 12 meses, o preço para casal e quando vale a pena pagar."
+title: "Quanto custa um app financeiro? O preço de 24 apps em 12 meses"
+description: "De R$ 49,90 a R$ 599,90 por ano: o plano pago mais barato de 24 apps financeiros em 12 meses, o preço para casal e quando vale a pena pagar."
 date: 2026-12-18
+atualizado: 2026-12-28
 tag: "Finanças pessoais"
 capa: "https://images.unsplash.com/photo-1611125832047-1d7ad1e8e48f?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
 
 **Quanto custa um app financeiro?** Na propaganda, "menos de R$ 1 por dia". No ano, a conta muda de
-tamanho. Pegamos o plano pago mais barato de 23 apps, pela página oficial ou pela App Store, e
+tamanho. Pegamos o plano pago mais barato de 24 apps, pela página oficial ou pela App Store, e
 multiplicamos por 12 meses. Metade custa mais de R$ 226.
 
 ## O plano pago mais barato, em 12 meses
@@ -18,11 +19,12 @@ multiplicamos por 12 meses. Metade custa mais de R$ 226.
 | [Minhas Contas](/alternativa-ao/minhas-contas/) | Premium anual | R$ 49,90 |
 | [Toshl](/alternativa-ao/toshl/) | Pro anual | R$ 64,90 |
 | [FinWapp](/alternativa-ao/finwapp/) | Plus anual | R$ 89,00 |
+| [AppBolso](/alternativa-ao/appbolso/) | Carteira, no anual | R$ 94,80 |
 | [Mobills](/alternativa-ao/mobills/) | Premium anual | R$ 99,90 |
 | [Money Manager](/alternativa-ao/money-manager/) | Assinatura de 1 ano | R$ 109,90 |
-| [AppBolso](/alternativa-ao/appbolso/) | Carteira, mês a mês | R$ 118,80 |
 | [ZapGastos](/alternativa-ao/zapgastos/) | WhatsApp, no anual | R$ 118,80 |
 | [Calculando Riquezas](/alternativa-ao/calculando-riquezas/) | Controle anual | R$ 149,00 |
+| [AI Money](/alternativa-ao/ai-money/) | Pro anual | R$ 166,90 |
 | [Finnly](/alternativa-ao/finnly/) | Plus anual | R$ 178,80 |
 | [Spendee](/alternativa-ao/spendee/) | Plus, mês a mês | R$ 178,80 |
 | [Controlei](/alternativa-ao/controlei/) | Anual | R$ 179,90 |
@@ -39,7 +41,7 @@ multiplicamos por 12 meses. Metade custa mais de R$ 226.
 | [Noh](/alternativa-ao/noh/) | Conta Conjunta anual, para o casal | R$ 379,00 |
 | [YNAB](/alternativa-ao/ynab/) | Assinatura listada na App Store | R$ 599,90 |
 
-Preços lidos entre 16 e 18 de dezembro de 2026. Onde a página oferece anual e mensal, vale o mais
+Preços lidos entre 16 e 18 de dezembro de 2026; os de AppBolso e AI Money, no dia 28. Onde a página oferece anual e mensal, vale o mais
 barato no ano. Alguns desses apps também têm plano grátis; a tabela é do que se paga quando ele
 acaba.
 
@@ -49,7 +51,7 @@ acaba.
 de baixo.
 
 **O plano de entrada sem o principal.** O mais barato pode não incluir a segunda pessoa. No AppBolso,
-sair do plano Carteira para o Casa leva o ano de R$ 118,80 para R$ 478,80.
+sair do plano Carteira para o Casa leva o ano de R$ 94,80 para R$ 358,80, no anual.
 
 **O teste com cartão.** Esquecer de cancelar é uma
 [assinatura esquecida](/blog/assinaturas-esquecidas/) a mais, justo no app que deveria achá-las.

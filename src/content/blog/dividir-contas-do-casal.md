@@ -29,7 +29,8 @@ mesmo xampu.
 | Mercado, limpeza, farmácia de uso comum | Presente para a própria família |
 | Delivery quando os dois comem | Assinatura que só um usa |
 
-A regra prática cabe numa linha: **se os dois usam, é da casa; se só um usa, é pessoal** —
+A regra prática, detalhada em [o meu, o seu e o nosso](/para/casal/o-meu-o-seu-e-o-nosso/), cabe numa
+linha: **se os dois usam, é da casa; se só um usa, é pessoal** —
 mesmo que tenha passado no mesmo caixa do mercado. O que ficar no meio, decidam uma vez e
 escrevam. Decidir de novo todo mês é o que cansa.
 

@@ -193,4 +193,5 @@ Pegue um papel e escreva quatro números:
 
 Subtraia o segundo, o terceiro e o quarto do primeiro. Se sobrou, é seu, e pode ir para a
 ceia. Se não sobrou, o 13º ainda fez o trabalho mais importante dele: impediu que janeiro
-virasse a dívida de março.
+virasse a dívida de março. O passo seguinte, semana a semana, está em
+[organizar as finanças em 2027](/blog/organizar-as-financas-em-2027/).

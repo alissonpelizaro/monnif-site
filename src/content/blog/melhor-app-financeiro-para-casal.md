@@ -2,6 +2,7 @@
 title: "O melhor app financeiro para casal: quanto custa a segunda pessoa"
 description: "Em quase todo app, a segunda pessoa é paga. Quanto dez apps cobram de um casal em 12 meses, e por que o Monnif é o melhor app financeiro para casal."
 date: 2026-12-18
+atualizado: 2026-12-28
 tag: "Finanças pessoais"
 capa: "https://images.unsplash.com/photo-1533229613598-751dc97ec35f?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
@@ -10,7 +11,7 @@ O **melhor app financeiro para casal** não é o que tem mais gráfico. É o que
 primeiro obstáculo costuma aparecer na tela de convite: para chamar a outra pessoa, assine.
 
 Comparamos o que dez apps cobram para duas pessoas dividirem a mesma conta, pela página oficial
-de cada um, lida entre 16 e 18 de dezembro de 2026. O texto é do Monnif, que está na tabela.
+de cada um, lida entre 16 e 18 de dezembro de 2026; a do AppBolso, no dia 28. O texto é do Monnif, que está na tabela.
 
 ## O preço da segunda pessoa em 12 meses
 
@@ -20,15 +21,16 @@ de cada um, lida entre 16 e 18 de dezembro de 2026. O texto é do Monnif, que es
 | [FinWapp](/alternativa-ao/finwapp/) | Plus anual, com 1 dependente | R$ 89,00 |
 | [Calculando Riquezas](/alternativa-ao/calculando-riquezas/) | Controle anual, cada um no seu número | R$ 149,00 |
 | [Spendee](/alternativa-ao/spendee/) | Plus, mês a mês, com carteira partilhada | R$ 178,80 |
+| [AppBolso](/alternativa-ao/appbolso/) | Casa, no anual, para juntar os dois num saldo só | R$ 358,80 |
 | [Fynans](/alternativa-ao/fynans/) | Casal, mês a mês | R$ 358,80 |
 | [Meu Assessor](/alternativa-ao/meu-assessor/) | Anual, em 12x | R$ 358,80 |
 | [ZapGastos](/alternativa-ao/zapgastos/) | Plus anual | R$ 358,80 |
 | [Noh](/alternativa-ao/noh/) | Conta Conjunta anual | R$ 379,00 |
-| [AppBolso](/alternativa-ao/appbolso/) | Casa, mês a mês | R$ 478,80 |
 | [YNAB](/alternativa-ao/ynab/) | Assinatura listada na App Store | R$ 599,90 |
 
 Mobills, Organizze, Finnly, Pierre e BobiCash não entraram porque a página oficial não fala em
-conta compartilhada.
+conta compartilhada. O [AI Money](/alternativa-ao/ai-money/) dá dois espaços grátis para dividir
+despesas, com 2 registros por dia pelo WhatsApp; o fundo comum do casal é pago.
 
 ## O que um app de casal precisa ter
 
@@ -64,7 +66,8 @@ Para quem fecha o mês com uma transferência só, o caminho de
 
 Nenhum app decide se vai ser meio a meio ou proporcional à renda. Essa conversa vem primeiro, e
 está em [dinheiro a dois](/blog/dinheiro-a-dois/). A comparação por critério, incluindo a planilha,
-está em [controle financeiro para casal: qual usar](/comparar/casal/).
+está em [controle financeiro para casal: qual usar](/comparar/casal/). O frente a frente mais pedido é
+[Monnif ou AppBolso](/blog/monnif-ou-appbolso/).
 
 Hoje à noite, criem a conta da casa e façam um teste: cada um lança, pelo próprio WhatsApp, o
 último gasto que fez para os dois. Se os dois aparecem na mesma tela, o mais difícil já foi.

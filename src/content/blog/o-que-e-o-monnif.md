@@ -2,6 +2,7 @@
 title: "O que é o Monnif: o guia do app grátis de gestão financeira"
 description: "O que é o Monnif, como funciona no WhatsApp, o que é grátis, onde baixar, quem faz e para quem serve. O guia do app gratuito de gestão financeira."
 date: 2026-12-21
+atualizado: 2026-12-28
 tag: "Guia do app"
 capa: "https://images.unsplash.com/photo-1773332585698-cba3c91b73e4?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
@@ -115,7 +116,7 @@ sustentam o app, que não tem anúncio e não vende dados. O modelo inteiro est�
 ## Por que ele é a melhor escolha gratuita
 
 Porque junta, sem cobrar, o que os outros costumam vender em partes: WhatsApp com áudio, segunda
-pessoa, cartão com fatura e app em todo lugar. Entre os 31 apps ativos que comparamos pela página
+pessoa, cartão com fatura e app em todo lugar. Entre os 32 apps ativos que comparamos pela página
 oficial, nenhum outro oferece os quatro no plano grátis.
 
 As provas, uma por uma, estão em

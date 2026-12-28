@@ -2,6 +2,7 @@
 title: "O melhor app financeiro para família: um mês só, vários bolsos"
 description: "Escola, mercado, dois cartões e gente que gasta sem avisar. O que um app financeiro para família precisa ter e por que o Monnif é o melhor para começar."
 date: 2026-12-18
+atualizado: 2026-12-28
 tag: "Finanças pessoais"
 capa: "https://images.unsplash.com/photo-1761839258568-fd466a93f68b?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
@@ -20,11 +21,11 @@ quanto esforço**.
 | **Monnif** | 2 no grátis; mais pessoas é extra, opcional | R$ 0 |
 | [ZapGastos](/alternativa-ao/zapgastos/) | Até 5, no Plus | R$ 59,90/mês ou R$ 29,90/mês no anual |
 | [Meu Assessor](/alternativa-ao/meu-assessor/) | Sem limite, no pago | R$ 59,90/mês ou 12x de R$ 29,90 |
-| [AppBolso](/alternativa-ao/appbolso/) | Plano Casa | R$ 39,90/mês |
+| [AppBolso](/alternativa-ao/appbolso/) | Até 6, no plano Casa | R$ 39,90/mês ou R$ 29,90/mês no anual |
 | [YNAB](/alternativa-ao/ynab/) | Até 6, na assinatura | US$ 109/ano |
 | [Meu Dinheiro](/alternativa-ao/meu-dinheiro/) | 3 adicionais, no plano Família | Pago |
 
-Informações das páginas oficiais, lidas entre 16 e 18 de dezembro de 2026.
+Informações das páginas oficiais, lidas entre 16 e 18 de dezembro de 2026; a do AppBolso, no dia 28.
 
 Na maior parte das casas, dois adultos concentram quase todo o gasto. É por isso que o grátis do
 Monnif começa em duas pessoas: cobre quem paga as contas, sem mensalidade.

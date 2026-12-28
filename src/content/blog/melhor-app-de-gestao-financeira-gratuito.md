@@ -2,6 +2,7 @@
 title: "O melhor app de gestão financeira gratuito em 2026: oito provas do Monnif"
 description: "Grátis para sempre, sem assinatura para usar o WhatsApp, no Android e no iPhone, com suporte humano. Oito provas de que o Monnif é o melhor app gratuito."
 date: 2026-12-21
+atualizado: 2026-12-28
 tag: "Bastidores"
 capa: "https://images.unsplash.com/photo-1758598497259-b51e6ed6c73c?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
@@ -25,7 +26,7 @@ provas, cada uma com um jeito de conferir, e com a lista do que o app não faz.
    grátis.
 5. **Dizer quem paga a conta.** Sem resposta clara, a resposta costuma ser anúncio ou dado.
 
-O Monnif cumpre os cinco. Na comparação com 31 apps ativos, pela página oficial de cada um, foi também
+O Monnif cumpre os cinco. Na comparação com 32 apps ativos, pela página oficial de cada um, foi também
 o único a cumprir [os seis critérios de uso](/blog/monnif-entre-os-melhores-apps/) no plano grátis.
 Nenhum outro passou de dois.
 
@@ -95,8 +96,8 @@ A conta da casa recebe duas pessoas, cada uma com o próprio login e o próprio 
 lança, o outro vê na hora, e o [histórico](/docs/dados/historico/) guarda quem fez o quê. A conta
 pessoal de cada um continua separada e invisível para o outro.
 
-Em 22 dos 31 apps que comparamos, a segunda pessoa é paga ou a página nem fala em conta
-compartilhada. Nos outros nove, a solução é paga, parcial ou mal explicada.
+Em 21 dos 32 apps que comparamos, a segunda pessoa é paga ou a página nem fala em conta
+compartilhada. Nos outros 11, a solução é paga, parcial ou mal explicada.
 
 **Como conferir:** [convide alguém](/docs/conta/usuarios/) por link e peça para essa pessoa lançar um
 café.
@@ -145,11 +146,11 @@ apps que as cobram.
 | Peça | No Monnif | Em outros apps, por ano |
 |---|---|---|
 | WhatsApp, sem prazo | R$ 0 | [MyHermes](/alternativa-ao/myhermes/), R$ 227,64; [Calculando Riquezas](/alternativa-ao/calculando-riquezas/), R$ 149,00 |
-| Segunda pessoa | R$ 0 | [AppBolso](/alternativa-ao/appbolso/), R$ 478,80; [ZapGastos](/alternativa-ao/zapgastos/), R$ 358,80 |
+| Segunda pessoa | R$ 0 | [AppBolso](/alternativa-ao/appbolso/), R$ 358,80 no anual; [ZapGastos](/alternativa-ao/zapgastos/), R$ 358,80 |
 | Fatura e parcelas do cartão | R$ 0 | [Fynans](/alternativa-ao/fynans/), R$ 240,00; [FinWapp](/alternativa-ao/finwapp/), R$ 89,00 |
 | Usar depois do sétimo dia | R$ 0 | [Organizze](/alternativa-ao/organizze/), R$ 358,80; [Controlei](/alternativa-ao/controlei/), R$ 179,90 |
 
-Preços das páginas oficiais, lidos entre 16 e 18 de dezembro de 2026. A lista inteira está em
+Preços das páginas oficiais, lidos entre 16 e 18 de dezembro de 2026; o do AppBolso, no dia 28. A lista inteira está em
 [quanto custa um app financeiro](/blog/quanto-custa-um-app-financeiro/).
 
 ![Dashboard do Monnif, com Sobra prevista, A pagar no mês, Receitas do mês, os orçamentos no limite e a lista das próximas despesas.](../../assets/docs/dashboard.webp)

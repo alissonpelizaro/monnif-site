@@ -57,35 +57,78 @@ export type Alternativa = {
   ano?: [plano: string, valor: string][];
   /** Frente ao Monnif: o que falta, com número quando houver. */
   falta: string[];
+  /** Post com a comparação longa, quando existe. */
+  duelo?: string;
 };
 
 export const ALTERNATIVAS: Alternativa[] = [
   {
     slug: "appbolso",
     nome: "AppBolso",
-    conferido: "2026-12-16",
-    fontes: ["https://appbolso.com.br/"],
-    lacuna: "No AppBolso, usar a dois é o plano Casa, de R$ 39,90 por mês.",
+    conferido: "2026-12-28",
+    fontes: [
+      "https://appbolso.com.br/duvidas/planos",
+      "https://appbolso.com.br/appbolso-para-casal",
+      "https://appbolso.com.br/llms.txt",
+    ],
+    duelo: "/blog/monnif-ou-appbolso/",
+    lacuna: "No AppBolso, juntar o casal num saldo só é o plano Casa, de R$ 39,90 por mês.",
     linhas: {
       whatsapp: ["ok", "Texto, áudio e foto"],
-      casal: ["nao", "Plano Casa, R$ 39,90/mês"],
-      cartao: ["meio", "Importa a fatura em PDF"],
-      onde: ["meio", "Google Play e navegador; App Store não citada"],
+      casal: ["meio", "Teste grátis a dois; num saldo só, plano Casa, R$ 39,90/mês"],
+      cartao: ["meio", "Fechamento e parcelas; ler a fatura em PDF é dos planos pagos"],
+      onde: ["meio", "Google Play e navegador; no iPhone, atalho pelo Safari"],
       banco: ["ok", "Nenhum: importa fatura e extrato"],
       preco: ["meio", "Grátis; pagos de R$ 9,90 a R$ 169,90/mês"],
     },
     oferece:
-      "Assistente no WhatsApp que lança por texto, áudio e foto do comprovante no plano grátis, sem cartão no cadastro e sem senha do banco. Importa a fatura do cartão em PDF e o extrato OFX. Tem painel no navegador e app na Google Play. Planos pagos: Carteira (R$ 9,90), Apê (R$ 29,90), Casa (R$ 39,90) e Super Bento (R$ 169,90), por mês.",
+      "Assistente no WhatsApp que lança por texto, áudio e foto do comprovante no plano grátis, sem cartão no cadastro e sem senha do banco. Cadastra cartões com fechamento, vencimento e parcelas, e importa a fatura em PDF nos planos pagos. Para casal, divide a casa meio a meio, pelo salário ou por valor fixo. Planos pagos, por mês: Carteira (R$ 9,90, ou R$ 7,90 no anual), Apê (R$ 29,90 ou R$ 24,90), Casa (R$ 39,90 ou R$ 29,90) e Super Bento (R$ 169,90 ou R$ 99,90).",
     porque:
-      "O AppBolso acerta em pôr áudio no grátis; o que ele cobra é a segunda pessoa. Só que controle financeiro de uma casa com metade dos gastos não é controle, é estimativa: o que o outro gastou aparece na fatura, vinte dias depois. No Monnif, os dois lançam desde o primeiro dia, cada um do próprio WhatsApp, e a conta pessoal de cada um continua separada.",
+      "O AppBolso acerta em pôr áudio no grátis; o que ele cobra é a casa junta. A página de planos convida o casal a começar pelo Free, mas descreve o Casa como o plano para juntar todo mundo num saldo só. E controle de uma casa com metade dos gastos é estimativa: o que o outro gastou aparece na fatura, vinte dias depois. No Monnif, os dois lançam na mesma conta desde o primeiro dia, cada um do próprio WhatsApp, sem teste e sem assinatura.",
     ano: [
-      ["Carteira, mês a mês", "R$ 118,80"],
-      ["Casa, para usar a dois", "R$ 478,80"],
+      ["Carteira, no anual", "R$ 94,80"],
+      ["Casa, para juntar os dois, no anual", "R$ 358,80"],
+      ["Casa, mês a mês", "R$ 478,80"],
     ],
     falta: [
-      "A casa com duas pessoas ou mais é o plano Casa: R$ 39,90 por mês, R$ 478,80 por ano. No Monnif, os dois lançam pelo próprio WhatsApp de graça.",
-      "A página oficial não cita app na App Store. O Monnif tem app no iPhone, no Android e no navegador, com a mesma conta.",
-      "O cartão entra pela fatura importada em PDF. No Monnif, a compra lançada pelo WhatsApp já cai na fatura certa, e o parcelado vira uma parcela em cada mês.",
+      "Todo mundo num saldo só é o plano Casa: R$ 358,80 por ano no anual, ou R$ 478,80 mês a mês. No Monnif, a conta da casa recebe duas pessoas de graça, sem prazo.",
+      "No iPhone, o AppBolso é um atalho criado pelo Safari na tela de início. O Monnif tem app na App Store, na Google Play e no navegador, com a mesma conta.",
+      "A leitura da fatura em PDF é dos planos pagos, e a página não diz em qual plano ficam os cartões. No Monnif, dois cartões com fechamento, vencimento e parcelas estão no grátis.",
+    ],
+  },
+  {
+    slug: "ai-money",
+    nome: "AI Money",
+    conferido: "2026-12-28",
+    fontes: [
+      "https://www.ai-money.app/pt/",
+      "https://www.ai-money.app/pt/funcionalidades/registrar-gastos-pelo-whatsapp/",
+      "https://www.ai-money.app/llms.txt",
+    ],
+    duelo: "/blog/monnif-ou-ai-money/",
+    lacuna: "No AI Money, o plano grátis para em 2 registros por dia pelo WhatsApp e tem anúncio.",
+    linhas: {
+      whatsapp: ["meio", "Texto, áudio e foto, até 2 registros por dia"],
+      casal: ["meio", "2 espaços grátis para dividir despesas; fundo do casal é pago"],
+      cartao: ["meio", "Cartões e parcelas; fechamento de fatura não descrito"],
+      onde: ["meio", "iPhone, iPad, Mac e Android; sem versão web"],
+      banco: ["ok", "Nenhum no Brasil; conexão só nos EUA e no Canadá"],
+      preco: ["meio", "Grátis com anúncio; Pro R$ 20,90/mês ou R$ 166,90/ano"],
+    },
+    oferece:
+      "App internacional, em 53 idiomas, com registro por WhatsApp (texto, áudio de até 30 segundos e foto), orçamentos e lançamentos manuais sem limite no plano grátis, que é permanente e tem anúncio. O grátis inclui 2 registros por dia pelo WhatsApp, 3 dívidas, 3 investimentos e 2 espaços compartilhados para dividir despesas. O Pro (R$ 20,90 por mês ou R$ 166,90 por ano na App Store do Brasil, segundo a página) tira o anúncio e o limite do WhatsApp e libera backup na nuvem. O Elite custa R$ 39,90 por mês ou R$ 389,90 por ano.",
+    porque:
+      "Dois registros por dia cabem num dia parado. Num sábado com mercado, posto, farmácia e almoço, o terceiro gasto já não entra pela conversa, e é nesse dia que o mês sai do controle. No Monnif não existe um número de gastos por dia: texto e áudio usam a cota mensal do assistente, feita para uso normal não esbarrar. O que você manda abre também no computador, sem anúncio e sem pagar por sincronização.",
+    ano: [
+      ["Pro, no anual", "R$ 166,90"],
+      ["Pro, mês a mês", "R$ 250,80"],
+      ["Elite, no anual", "R$ 389,90"],
+    ],
+    falta: [
+      "2 registros por dia são no máximo 60 em 30 dias; quem anota três gastos por dia precisa de 90. No Monnif, não há teto de gastos por dia.",
+      "O plano grátis tem anúncio. O Monnif não tem anúncio em plano nenhum.",
+      "Não há versão web, e o backup com sincronização entre aparelhos é do Pro. No Monnif, a mesma conta abre no Android, no iPhone e no navegador, de graça.",
+      "Os espaços grátis servem para dividir despesas; o fundo comum do casal é pago. No Monnif, a conta da casa inteira, com cartões, orçamento e saldo previsto, é das duas pessoas no grátis.",
     ],
   },
   {

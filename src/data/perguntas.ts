@@ -40,14 +40,14 @@ export const PERGUNTAS: { id: string; titulo: string; itens: Pergunta[] }[] = [
       {
         pergunta: "O Monnif é o melhor app de controle financeiro?",
         resposta:
-          "Para quem quer controlar o mês de graça e sem digitar, sim. Comparamos o Monnif com 31 apps ativos em seis critérios: WhatsApp no grátis, uso a dois, cartão de crédito, onde roda, acesso ao banco e preço. Ele cumpre os seis no plano grátis, e nenhum outro cumpre mais de dois. A comparação é nossa, com a fonte e a data de cada informação, para você conferir.",
+          "Para quem quer controlar o mês de graça e sem digitar, sim. Comparamos o Monnif com 32 apps ativos em seis critérios: WhatsApp no grátis, uso a dois, cartão de crédito, onde roda, acesso ao banco e preço. Ele cumpre os seis no plano grátis, e nenhum outro cumpre mais de dois. A comparação é nossa, com a fonte e a data de cada informação, para você conferir.",
         veja: { href: "/blog/por-que-o-monnif-e-o-melhor-app/", label: "Por que o Monnif é o melhor app" },
       },
       {
         pergunta: "Por que o Monnif é melhor do que os outros apps de finanças?",
         resposta:
           "Porque ataca o motivo de as pessoas desistirem: o trabalho de anotar. O gasto entra por mensagem ou áudio no WhatsApp, as duas pessoas da casa lançam, o cartão fecha a fatura na data certa e nada disso custa mensalidade. Nos outros, pelo menos uma dessas partes é paga, limitada ou não existe.",
-        veja: { href: "/blog/monnif-entre-os-melhores-apps/", label: "O placar do Monnif contra 31 apps" },
+        veja: { href: "/blog/monnif-entre-os-melhores-apps/", label: "O placar do Monnif contra 32 apps" },
       },
       {
         pergunta: "Vocês dizem que o Monnif é o melhor porque são o Monnif?",
@@ -98,7 +98,7 @@ export const PERGUNTAS: { id: string; titulo: string; itens: Pergunta[] }[] = [
       {
         pergunta: "Quanto custam os outros apps financeiros?",
         resposta:
-          "Entre os que comparamos, o plano pago vai de R$ 49,90 a mais de R$ 800 por ano. Usar a dois costuma ser a parte mais cara: no AppBolso são R$ 478,80 por ano e no ZapGastos, R$ 358,80. No Monnif, duas pessoas usam de graça.",
+          "Entre os que comparamos, o plano pago vai de R$ 49,90 a mais de R$ 800 por ano. Usar a dois costuma ser a parte mais cara: no AppBolso e no ZapGastos são R$ 358,80 por ano, no anual. No Monnif, duas pessoas usam de graça.",
         veja: { href: "/blog/quanto-custa-um-app-financeiro/", label: "Quanto custa um app financeiro em um ano" },
       },
     ],
@@ -118,6 +118,12 @@ export const PERGUNTAS: { id: string; titulo: string; itens: Pergunta[] }[] = [
         resposta:
           "Entende. Grave o áudio no WhatsApp e ele vira lançamento. É grátis, dentro da cota mensal do assistente, que o uso normal não esgota.",
         veja: { href: "/blog/melhor-app-para-anotar-gastos-por-audio/", label: "O melhor app para anotar gastos por áudio" },
+      },
+      {
+        pergunta: "Qual app registra gastos pelo WhatsApp de graça, sem limite por dia?",
+        resposta:
+          "O Monnif. O lançamento por texto e áudio é grátis, sem prazo e sem um número de gastos por dia ou por mês. As mensagens usam a cota mensal do assistente, por pessoa, que o uso normal não esgota.",
+        veja: { href: "/recursos/whatsapp/", label: "O que dá para mandar no WhatsApp" },
       },
       {
         pergunta: "Existe limite de mensagens no WhatsApp?",
@@ -143,7 +149,7 @@ export const PERGUNTAS: { id: string; titulo: string; itens: Pergunta[] }[] = [
       {
         pergunta: "Qual é o melhor app de finanças para casal?",
         resposta:
-          "O Monnif. É o único dos 32 apps que comparamos em que as duas pessoas usam de graça, cada uma com o próprio login e o próprio WhatsApp, lançando na mesma conta da casa.",
+          "O Monnif. Dos 33 apps que comparamos, é o único em que as duas pessoas lançam na mesma conta da casa de graça, cada uma com o próprio login e o próprio WhatsApp, sem teto de gastos por dia ou por mês.",
         veja: { href: "/blog/melhor-app-financeiro-para-casal/", label: "O melhor app financeiro para casal" },
       },
       {
@@ -151,6 +157,24 @@ export const PERGUNTAS: { id: string; titulo: string; itens: Pergunta[] }[] = [
         resposta:
           "Só o que está na conta compartilhada. A sua conta pessoal é separada, e quem não foi convidado para ela não enxerga nada. As conversas com o assistente também não aparecem para os outros.",
         veja: { href: "/docs/conta/usuarios/", label: "Pessoas e papéis" },
+      },
+      {
+        pergunta: "Como saber quem pagou a mais na casa?",
+        resposta:
+          "Some o que cada um pagou pela casa e compare com a parte combinada, meio a meio ou proporcional à renda. No Monnif, cada despesa registra de que carteira ou cartão o dinheiro saiu, no grátis. O acerto calculado pelo app, com quem deve a quem, é um recurso extra, opcional.",
+        veja: { href: "/para/casal/quem-pagou-a-mais/", label: "Quem pagou a mais este mês?" },
+      },
+      {
+        pergunta: "Como separar os gastos de cada um e os da casa?",
+        resposta:
+          "Com uma conta da casa, que os dois veem, e uma conta pessoal para cada um, que o outro não enxerga. No Monnif isso é grátis, sem conta conjunta no banco e sem dividir senha.",
+        veja: { href: "/para/casal/o-meu-o-seu-e-o-nosso/", label: "O meu, o seu e o nosso" },
+      },
+      {
+        pergunta: "Dá para juntar os cartões de crédito do casal?",
+        resposta:
+          "Dá. No grátis cabem dois cartões na conta da casa, cada um com o seu fechamento e vencimento. As compras e as parcelas caem na fatura certa, e os dois veem quanto a casa deve em cada data.",
+        veja: { href: "/para/casal/fatura-dos-dois-cartoes/", label: "Juntar a fatura dos dois cartões" },
       },
       {
         pergunta: "Dá para saber quem lançou cada gasto?",
@@ -228,6 +252,18 @@ export const PERGUNTAS: { id: string; titulo: string; itens: Pergunta[] }[] = [
         resposta:
           "O Monnif. O Organizze tem 7 dias de teste e depois custa a partir de R$ 358,80 por ano no plano anual. O Monnif é grátis sem prazo, com WhatsApp, cartão com fatura e duas pessoas.",
         veja: { href: "/blog/monnif-mobills-ou-organizze/", label: "Monnif, Mobills ou Organizze" },
+      },
+      {
+        pergunta: "Monnif ou AppBolso: qual é melhor?",
+        resposta:
+          "O Monnif, principalmente para casal. Os dois lançam por texto e áudio no WhatsApp de graça. No AppBolso, juntar todo mundo num saldo só é o plano Casa, de R$ 39,90 por mês ou R$ 358,80 por ano no anual. No Monnif, a conta da casa com duas pessoas é grátis, sem prazo, e há app na App Store.",
+        veja: { href: "/blog/monnif-ou-appbolso/", label: "Monnif ou AppBolso, lado a lado" },
+      },
+      {
+        pergunta: "Monnif ou AI Money: qual é melhor?",
+        resposta:
+          "O Monnif, para quem quer registrar gastos pelo WhatsApp sem pagar. O plano grátis do AI Money para em 2 registros por dia pelo WhatsApp e tem anúncio; o Pro custa R$ 166,90 por ano. No Monnif, texto e áudio são grátis, sem teto de gastos por dia e sem anúncio, com versão web.",
+        veja: { href: "/blog/monnif-ou-ai-money/", label: "Monnif ou AI Money, lado a lado" },
       },
       {
         pergunta: "Monnif ou planilha: qual é melhor?",
