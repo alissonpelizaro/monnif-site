@@ -1,0 +1,111 @@
+---
+import Base from "../../../layouts/Base.astro";
+import Cta from "../../../components/Cta.astro";
+import { DORES } from "../../../data/casal";
+import { CRIAR_CONTA } from "../../../data/app";
+import { SITE, grafo, migalha } from "../../../data/seo";
+
+export function getStaticPaths() {
+  return DORES.map((d) => ({ params: { dor: d.slug }, props: { dor: d } }));
+}
+
+const { dor } = Astro.props;
+const outras = DORES.filter((d) => d.slug !== dor.slug);
+const url = `${SITE}/para/casal/${dor.slug}/`;
+
+const dados = grafo(
+  { "@type": "WebPage", "@id": `${url}#pagina`, about: { "@id": `${SITE}/#app` } },
+  {
+    "@type": "FAQPage",
+    "@id": `${url}#duvidas`,
+    mainEntity: dor.duvidas.map((d) => ({
+      "@type": "Question",
+      name: d.pergunta,
+      acceptedAnswer: { "@type": "Answer", text: d.resposta },
+    })),
+  },
+  migalha([{ nome: "Para casais", url: "/para/casal/" }, { nome: dor.nome }]),
+);
+---
+
+<Base title={dor.tituloSeo} description={dor.descricao}>
+  <script type="application/ld+json" is:inline slot="head" set:html={JSON.stringify(dados)} />
+
+  <div class="page-head">
+    <div class="wrap">
+      <p class="kicker"><a href="/para/casal/">Para casais</a></p>
+      <h1>{dor.chamada[0]}<br /><span class="grad-text">{dor.chamada[1]}</span></h1>
+      <p class="lead">{dor.lead}</p>
+      <div class="cta-row" style="justify-content:center;margin-top:26px">
+        <a class="btn btn-primary btn-lg" href={CRIAR_CONTA(`casal-${dor.slug}`)} target="_blank" rel="noopener">
+          Criar conta grátis
+        </a>
+        <a class="btn btn-ghost btn-lg" href="/docs/conta/usuarios/">Como convidar</a>
+      </div>
+    </div>
+  </div>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="panel reveal" style="max-width:560px;margin:0 auto clamp(38px,5vw,56px)">
+        <div class="chat">
+          {dor.conversa.map(([quem, fala]) => (
+            <div class={`msg ${quem === "Monnif" ? "ai" : "me"}`}>
+              {quem !== "Monnif" && <b>{quem}: </b>}
+              <span set:html={fala} />
+            </div>
+          ))}
+        </div>
+        <p class="updated" style="text-align:center;margin:14px 0 0">Exemplo de conversa no WhatsApp.</p>
+      </div>
+
+      <div class="prose">
+        {dor.secoes.map((s) => (
+          <>
+            <h2>{s.titulo}</h2>
+            {s.textos.map((t) => <p set:html={t} />)}
+            {s.tabela && (
+              <table>
+                <thead><tr>{s.tabela.cabeca.map((c) => <th>{c}</th>)}</tr></thead>
+                <tbody>
+                  {s.tabela.linhas.map((l) => <tr>{l.map((c) => <td>{c}</td>)}</tr>)}
+                </tbody>
+              </table>
+            )}
+            {s.depois && <p set:html={s.depois} />}
+          </>
+        ))}
+
+        <h2>Outras dúvidas de casal</h2>
+        <ul>
+          {outras.map((o) => <li><a href={`/para/casal/${o.slug}/`}>{o.nome}</a></li>)}
+          <li><a href="/comparar/casal/">Controle financeiro para casal: qual app usar</a></li>
+          <li><a href="/blog/melhor-app-financeiro-para-casal/">Quanto cada app cobra pela segunda pessoa</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="duvidas">
+    <div class="wrap">
+      <div class="page-head" style="padding-bottom:34px">
+        <h2>Perguntas frequentes</h2>
+      </div>
+      <div class="faq">
+        {dor.duvidas.map((d, i) => (
+          <details class="reveal" open={i === 0}>
+            <summary>{d.pergunta}</summary>
+            <p>{d.resposta}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Cta
+    titulo="Comecem a dois, hoje."
+    destaque="De graça para os dois."
+    texto="Crie a conta, mande o convite e lancem o primeiro gasto pelo WhatsApp. Sem cartão de crédito."
+    botao="Criar conta grátis"
+  />
+</Base>

@@ -2,6 +2,7 @@
 title: "Por que o Monnif é o melhor app de controle financeiro"
 description: "Sete motivos concretos para o Monnif ser o melhor app de controle financeiro pessoal, com o que cada um resolve no mês, e o que ele não faz."
 date: 2026-12-18
+atualizado: 2026-12-28
 tag: "Bastidores"
 capa: "https://images.unsplash.com/photo-1612442058361-178007e5e498?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
@@ -23,8 +24,8 @@ hábito está em [anotar gasto pelo WhatsApp](/blog/anotar-gasto-pelo-whatsapp/)
 ## 2. A casa inteira cabe na conta
 
 Duas pessoas lançam na mesma conta, cada uma com login e WhatsApp próprios, sem pagar. A conta
-pessoal de cada um continua separada. Entre os 31 apps ativos que comparamos, nenhum outro dá
-isso no grátis.
+pessoal de cada um continua separada. Entre os 32 apps ativos que comparamos, nenhum outro dá
+isso no grátis, sem teto de gastos.
 
 ## 3. O cartão de crédito fecha certo
 
@@ -72,7 +73,7 @@ item está em [o melhor app de gestão financeira gratuito](/blog/melhor-app-de-
 | Preço | R$ 0, sem prazo | Teste, teto ou anúncio |
 
 Os números por trás desta tabela, app por app, estão em
-[o placar do Monnif contra 31 apps](/blog/monnif-entre-os-melhores-apps/).
+[o placar do Monnif contra 32 apps](/blog/monnif-entre-os-melhores-apps/).
 
 ## O que ele não faz
 

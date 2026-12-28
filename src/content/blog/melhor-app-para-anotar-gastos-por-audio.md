@@ -2,6 +2,7 @@
 title: "O melhor app para anotar gastos por áudio no WhatsApp"
 description: "Só dois apps lançam por áudio no WhatsApp de graça e sem teto mensal de gastos. Quem cobra, quanto cobra e como falar para o gasto entrar certo."
 date: 2026-12-18
+atualizado: 2026-12-28
 tag: "Finanças pessoais"
 capa: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
@@ -20,6 +21,7 @@ está.
 | **Monnif** | **Sim, na cota mensal do assistente** | Já está no grátis |
 | [AppBolso](/alternativa-ao/appbolso/) | Sim | Já está no grátis |
 | [Jota](/alternativa-ao/jota/) | Sim, com limite de uso por dia | Pro, R$ 30/mês |
+| [AI Money](/alternativa-ao/ai-money/) | Sim, até 30 segundos e 2 registros por dia | Pro, R$ 20,90/mês |
 | [Fynans](/alternativa-ao/fynans/) | Sim, até 10 transações por mês | Pro, R$ 20/mês |
 | [FinWapp](/alternativa-ao/finwapp/) | Não | Plus, R$ 9,90/mês |
 | [OIKO](/alternativa-ao/oiko/) | Não | PRO, R$ 18,90/mês |
@@ -27,10 +29,10 @@ está.
 | [GranaZen](/alternativa-ao/granazen/) | Só em 3 dias de teste | Plano pago |
 | [BobiCash](/alternativa-ao/bobicash/) | Só em 7 dias de teste | R$ 29,90/mês |
 
-Informações das páginas oficiais, lidas entre 16 e 18 de dezembro de 2026.
+Informações das páginas oficiais, lidas entre 16 e 18 de dezembro de 2026; AppBolso e AI Money, no dia 28.
 
-Entre os dois primeiros, a diferença é a segunda pessoa. No AppBolso, usar a dois é o plano Casa,
-de R$ 39,90 por mês. No Monnif, os dois mandam áudio de graça, cada um do próprio número.
+Entre os dois primeiros, a diferença é a segunda pessoa. No AppBolso, juntar os dois num saldo só
+é o plano Casa, de R$ 39,90 por mês. No Monnif, os dois mandam áudio de graça, cada um do próprio número.
 
 ## Por que áudio muda o resultado
 

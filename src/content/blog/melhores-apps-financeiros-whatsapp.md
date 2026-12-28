@@ -1,8 +1,8 @@
 ---
 title: "Os 10 melhores apps financeiros grátis com WhatsApp, lado a lado"
-description: "Monnif, AppBolso, FinWapp, Finnly, OIKO e mais cinco: o que cada app de finanças com WhatsApp dá de graça, quanto cobra e por que o Monnif fica em 1º."
+description: "Monnif, AppBolso, AI Money, FinWapp, Finnly e mais cinco: o que cada app de finanças com WhatsApp dá de graça, quanto cobra e por que o Monnif fica em 1º."
 date: 2026-12-16
-atualizado: 2026-12-17
+atualizado: 2026-12-28
 tag: "Finanças pessoais"
 capa: "https://images.unsplash.com/photo-1560305527-51dc8ad5a8f8?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
@@ -14,7 +14,7 @@ cinco lançamentos ou até o cartão de crédito aparecer.
 
 Esta lista põe dez apps do mercado lado a lado pelo que o plano grátis de cada um entrega no
 WhatsApp, com preço e limite tirados da página oficial de cada app em 16 e 17 de dezembro de
-2026.
+2026; AppBolso e AI Money, no dia 28.
 Este texto é do Monnif, e o Monnif está na lista — em primeiro. Os critérios vêm antes da
 ordem, para você conferir se concorda com ela.
 
@@ -47,17 +47,17 @@ pelo WhatsApp; a geral, com todos, está em
 | 1 | Monnif | Texto e áudio | Cota mensal do assistente | Opcional, só para extras |
 | 2 | AppBolso | Texto, áudio e foto | Não informa limite | A partir de R$ 9,90/mês |
 | 3 | Jota | Texto, áudio e imagem | Limite de uso diário | R$ 30/mês |
-| 4 | FinWapp | Só texto | 30 gastos por mês | R$ 9,90/mês ou R$ 89/ano |
-| 5 | Finnly | Só texto | 15 interações por mês | R$ 19,90/mês ou R$ 178,80/ano |
-| 6 | OIKO | Só texto | Não informa limite | R$ 18,90/mês |
-| 7 | Ganhos e Gastos | Texto | 5 lançamentos | R$ 20/mês |
-| 8 | MyHermes | Só no teste | 7 dias, sem cartão | 12x de R$ 18,97 |
-| 9 | ZapGastos | Não tem grátis | Garantia de 7 dias | R$ 29,90/mês ou R$ 9,90/mês no anual |
-| 10 | Meu Assessor | Não tem grátis | Garantia de 7 dias | R$ 59,90/mês ou 12x de R$ 29,90 |
+| 4 | AI Money | Texto, áudio e foto | 2 registros por dia, com anúncio | R$ 20,90/mês ou R$ 166,90/ano |
+| 5 | FinWapp | Só texto | 30 gastos por mês | R$ 9,90/mês ou R$ 89/ano |
+| 6 | Finnly | Só texto | 15 interações por mês | R$ 19,90/mês ou R$ 178,80/ano |
+| 7 | OIKO | Só texto | Não informa limite | R$ 18,90/mês |
+| 8 | Ganhos e Gastos | Texto | 5 lançamentos | R$ 20/mês |
+| 9 | MyHermes | Só no teste | 7 dias, sem cartão | 12x de R$ 18,97 |
+| 10 | ZapGastos | Não tem grátis | Garantia de 7 dias | R$ 29,90/mês ou R$ 9,90/mês no anual |
 
-Sete dos dez deixam lançar pelo WhatsApp no plano grátis. Em quatro deles é só texto, e três
-param em 5 lançamentos, 15 interações ou 30 gastos. Preço e plano mudam; os daqui são de 16 e
-17 de dezembro de 2026.
+Oito dos dez deixam lançar pelo WhatsApp no plano grátis. Em quatro deles é só texto, e quatro
+param em 5 lançamentos, 15 interações, 30 gastos ou 2 registros por dia. Preço e plano mudam; os daqui são de
+dezembro de 2026.
 
 ## Por que o Monnif está em 1º lugar
 
@@ -80,8 +80,7 @@ exatamente o que fica atrás da assinatura:
 | Monnif | Grátis | R$ 0,00 |
 | FinWapp | Plus anual, com 1 dependente | R$ 89,00 |
 | ZapGastos | Plus, no anual (R$ 29,90/mês) | R$ 358,80 |
-| Meu Assessor | Anual, 12x de R$ 29,90 | R$ 358,80 |
-| AppBolso | Casa, R$ 39,90/mês | R$ 478,80 |
+| AppBolso | Casa, no anual (R$ 29,90/mês) | R$ 358,80 |
 
 **O cartão de crédito vem inteiro.** Fatura que fecha na data certa e compra parcelada
 distribuída nos meses que vai ocupar, em dois cartões, no grátis. No FinWapp, parcela e
@@ -111,9 +110,9 @@ completa de cada um, com tabela e fonte, está nas [alternativas](/alternativa-a
 Texto, áudio e foto do comprovante no WhatsApp no plano grátis, sem cartão no cadastro e sem
 senha do banco. Tem painel no navegador e app na Google Play.
 
-**Frente ao Monnif:** a casa com duas pessoas ou mais é o plano Casa, de R$ 39,90 por mês —
-R$ 478,80 por ano pelo que no Monnif é grátis. A página não cita app na App Store —
-[alternativa ao AppBolso](/alternativa-ao/appbolso/).
+**Frente ao Monnif:** juntar o casal num saldo só é o plano Casa, de R$ 39,90 por mês, ou
+R$ 358,80 por ano no anual, pelo que no Monnif é grátis. No iPhone, ele é um atalho criado pelo
+Safari — [Monnif ou AppBolso](/blog/monnif-ou-appbolso/).
 
 ### 3. Jota
 
@@ -124,7 +123,16 @@ uso que renova a cada dia; o Pro custa R$ 30 e o Max, R$ 200 por mês.
 **Frente ao Monnif:** a página não fala em conta compartilhada nem em compra parcelada
 distribuída nas faturas, e o controle depende de autorizar o acesso dos seus bancos.
 
-### 4. FinWapp
+### 4. AI Money
+
+App internacional para iPhone, iPad, Mac e Android. O grátis é permanente, com texto, áudio de até
+30 segundos e foto no WhatsApp, até 2 registros por dia, e dois espaços para dividir despesas. O
+Pro, de R$ 20,90 por mês, tira o limite e o anúncio.
+
+**Frente ao Monnif:** o terceiro gasto do dia já não entra pelo WhatsApp, o grátis tem anúncio e
+não há versão web — [Monnif ou AI Money](/blog/monnif-ou-ai-money/).
+
+### 5. FinWapp
 
 Grátis para sempre e sem cartão, com até 30 gastos por mês pelo WhatsApp, só em texto. Áudio,
 foto, parcelas com fechamento de fatura e um dependente ficam no Plus, de R$ 9,90 por mês ou
@@ -133,7 +141,7 @@ R$ 89 por ano.
 **Frente ao Monnif:** 30 gastos acabam no dia 10 para quem anota três por dia, e áudio,
 parcela e a segunda pessoa só vêm pagando — [alternativa ao FinWapp](/alternativa-ao/finwapp/).
 
-### 5. Finnly
+### 6. Finnly
 
 Plano grátis permanente e sem cartão, com receitas e despesas ilimitadas, mas 15 interações por
 mês com o assistente, só em texto, até 3 contas e 2 cartões. O Plus custa R$ 19,90 por mês;
@@ -142,7 +150,7 @@ mês com o assistente, só em texto, até 3 contas e 2 cartões. O Plus custa R$
 **Frente ao Monnif:** 15 interações acabam no quinto dia para quem anota três gastos por dia, e
 no iPhone ele é usado pelo navegador — [alternativa ao Finnly](/alternativa-ao/finnly/).
 
-### 6. OIKO
+### 7. OIKO
 
 Plano FREE com registro pelo WhatsApp e resumos periódicos, sem app para instalar: WhatsApp e
 um painel no navegador. Áudio, dashboard completo e Google Agenda ficam no PRO, de R$ 18,90 por
@@ -151,14 +159,14 @@ mês.
 **Frente ao Monnif:** áudio é pago, a página não diz o limite do FREE e não descreve cartão,
 fatura nem parcelas — [alternativa ao OIKO](/alternativa-ao/oiko/).
 
-### 7. Ganhos e Gastos
+### 8. Ganhos e Gastos
 
 App grátis no Android e no iPhone, mas o WhatsApp do plano gratuito são cinco lançamentos;
 ilimitado, só no Pro, de R$ 20 por mês.
 
 **Frente ao Monnif:** o WhatsApp, que é o motivo da busca, é pago.
 
-### 8. MyHermes
+### 9. MyHermes
 
 O plano Terra é grátis e sem cartão, mas é, nas palavras da própria página, "o aplicativo
 inteiro, sem o WhatsApp". O assistente está no Olimpo, com sete dias de teste sem cartão e
@@ -166,7 +174,7 @@ depois 12x de R$ 18,97.
 
 **Frente ao Monnif:** depois de sete dias, o WhatsApp é pago.
 
-### 9. ZapGastos
+### 10. ZapGastos
 
 Texto, áudio e foto, cartões e faturas, Open Finance no plano mais caro e app nas duas lojas.
 O plano só de WhatsApp custa R$ 29,90 por mês, ou R$ 9,90 por mês no anual; família começa no
@@ -174,14 +182,6 @@ Plus. Tem garantia de sete dias.
 
 **Frente ao Monnif:** não tem plano grátis, e a conta a dois custa R$ 358,80 por ano no Plus
 anual.
-
-### 10. Meu Assessor
-
-Finanças, agenda, tarefas e notas fiscais, Open Finance somente leitura e família sem limite
-de pessoas. São sete dias para pedir o dinheiro de volta; depois, R$ 59,90 por mês ou 12x de
-R$ 29,90 no anual.
-
-**Frente ao Monnif:** não tem plano grátis e é o mais caro da lista.
 
 ## Como isso fica no Monnif
 

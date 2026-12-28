@@ -2,6 +2,7 @@
 title: "Monnif em números: 5 mil usuários ativos e R$ 6 milhões registrados"
 description: "Mais de 5 mil usuários ativos, R$ 6 milhões registrados, 3 mil WhatsApps vinculados e suporte em 3 horas. O que cada número do Monnif conta."
 date: 2026-12-21
+atualizado: 2026-12-28
 tag: "Bastidores"
 capa: "https://images.unsplash.com/photo-1711097383282-28097ae16b1d?auto=format&fit=crop&w=1600&h=900&q=70"
 ---
@@ -111,10 +112,10 @@ Estes você confere sem depender da nossa palavra:
 | **3** | Números de WhatsApp que você pode vincular, cada um na conta que escolher |
 | **0** | Anúncios, no app e no e-mail |
 | **0** | Senhas de banco pedidas |
-| **6 de 6** | Critérios cumpridos na comparação com 31 apps; o segundo lugar cumpre 2 |
+| **6 de 6** | Critérios cumpridos na comparação com 32 apps; o segundo lugar cumpre 2 |
 
 A última linha está aberta, critério por critério, em
-[o placar contra 31 concorrentes](/blog/monnif-entre-os-melhores-apps/). A comparação é nossa, com a
+[o placar contra 32 concorrentes](/blog/monnif-entre-os-melhores-apps/). A comparação é nossa, com a
 fonte e a data de cada informação.
 
 ## O que esses números não provam

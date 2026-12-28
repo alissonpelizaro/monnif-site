@@ -3,6 +3,7 @@ import Base from "../../layouts/Base.astro";
 import Cta from "../../components/Cta.astro";
 import { EDITORA, ID_SITE, SITE, grafo, migalha } from "../../data/seo";
 import { CRIAR_CONTA } from "../../data/app";
+import { DORES } from "../../data/casal";
 
 const url = `${SITE}/para/casal/`;
 
@@ -47,6 +48,16 @@ const pontos = [
 
 const duvidas = [
   {
+    pergunta: "Qual o melhor app financeiro para casal pelo WhatsApp?",
+    resposta:
+      "O Monnif. Dos 33 apps que comparamos, é o único em que as duas pessoas lançam na mesma conta da casa de graça, cada uma com o próprio login e o próprio WhatsApp, sem teto de gastos por dia ou por mês. A comparação é nossa, com a fonte e a data de cada informação em monnif.com/alternativa-ao/.",
+  },
+  {
+    pergunta: "É grátis para os dois mesmo, ou é um teste?",
+    resposta:
+      "É grátis para os dois, sem prazo e sem cartão de crédito no cadastro. A conta da casa com duas pessoas, o WhatsApp por texto e áudio, dois cartões com fatura e parcelas e o orçamento fazem parte do grátis. Não há período de teste nem cobrança pela segunda pessoa.",
+  },
+  {
     pergunta: "O Monnif divide a conta e calcula quem deve quanto para quem?",
     resposta:
       "Por padrão, o Monnif trata o dinheiro da casa como um bolo só: as duas pessoas lançam na mesma conta e enxergam o mesmo total. Rachar um lançamento entre as pessoas e ver no acerto de contas quem deve a quem é um recurso extra, opcional.",
@@ -70,6 +81,41 @@ const duvidas = [
     pergunta: "Tem limite de pessoas na conta?",
     resposta:
       "De graça, a conta recebe duas pessoas — o casal, cada um com o próprio acesso. Incluir mais gente na mesma conta, como filhos, sogra ou sócio, é um recurso extra, opcional.",
+  },
+  {
+    pergunta: "Os dois precisam instalar um aplicativo?",
+    resposta:
+      "Não. O Monnif abre no navegador, e o gasto entra pelo WhatsApp que vocês já usam. Cada um cria o próprio acesso e vincula o número uma vez. Quem quiser o app encontra na Google Play e na App Store, de graça.",
+  },
+  {
+    pergunta: "Funciona se um usa Android e o outro usa iPhone?",
+    resposta:
+      "Funciona. Há app para os dois sistemas e versão para o navegador, com a mesma conta e os mesmos números em todos.",
+  },
+  {
+    pergunta: "Dá para lançar por áudio e por foto do cupom?",
+    resposta:
+      "Dá. Texto e áudio no WhatsApp são grátis. A foto do cupom, em que o assistente lê o estabelecimento, o valor e a data e confirma antes de gravar, é um recurso extra, opcional.",
+  },
+  {
+    pergunta: "Dá para controlar os cartões e as parcelas dos dois?",
+    resposta:
+      "Dá. No grátis cabem dois cartões na conta, um de cada pessoa, com dia de fechamento e de vencimento próprios. Uma compra de R$ 2.400 em 8x vira oito parcelas de R$ 300, cada uma na fatura certa.",
+  },
+  {
+    pergunta: "Dá para saber quanto cada um gastou?",
+    resposta:
+      "Dá. Pergunte ao assistente “quem gastou mais em julho?” e a resposta vem com o valor. Cada despesa também mostra a carteira ou o cartão de onde saiu, e o histórico guarda quem lançou.",
+  },
+  {
+    pergunta: "E se a renda de um dos dois muda todo mês?",
+    resposta:
+      "Cada mês é lançado com o que entrou de fato, e o saldo dos próximos dias se ajusta. Se vocês dividem a casa pela renda, refaçam a proporção no começo do mês, antes do primeiro vencimento.",
+  },
+  {
+    pergunta: "É seguro controlar o dinheiro do casal pelo WhatsApp?",
+    resposta:
+      "O número só é vinculado com um código gerado dentro do app, e o Monnif nunca pede senha de banco nem movimenta dinheiro. Excluir lançamento, convidar pessoas e ajustar saldo não acontecem por mensagem: exigem login. As suas conversas não são lidas pela outra pessoa e não treinam modelo de IA.",
   },
   {
     pergunta: "E se só um dos dois se interessar por planilha?",
@@ -153,6 +199,42 @@ const dados = grafo(
   <section style="padding-top:0">
     <div class="wrap">
       <div class="prose reveal">
+        <h2>Como fica na conversa</h2>
+        <div class="panel" style="margin-bottom:20px">
+          <div class="chat">
+            <div class="msg me"><b>Marina:</b> mercado 240 no cartão da Marina</div>
+            <div class="msg ai">Anotei: <b>Mercado — R$ 240,00</b>, em Alimentação, na conta da casa.</div>
+            <div class="msg me"><b>Caio:</b> 🎤 “paguei cento e vinte de gasolina”</div>
+            <div class="msg ai">Anotei: <b>Gasolina — R$ 120,00</b>, em Transporte, na conta da casa.</div>
+            <div class="msg me"><b>Caio:</b> quanto ainda dá pra gastar com mercado?</div>
+            <div class="msg ai">Sobram <b>R$ 320,00</b> do limite de R$ 1.800,00 deste mês.</div>
+          </div>
+        </div>
+        <p>
+          Exemplo de conversa. Cada um fala com o assistente pelo próprio número,
+          e os lançamentos dos dois aparecem na mesma lista, com o nome de quem
+          mandou.
+        </p>
+
+        <h2>O que o casal tem de graça</h2>
+        <table>
+          <thead><tr><th>No grátis, sem prazo</th><th>Recurso extra, opcional</th></tr></thead>
+          <tbody>
+            <tr><td>Conta da casa com duas pessoas, cada uma com login próprio</td><td>Mais pessoas na mesma conta</td></tr>
+            <tr><td>Conta pessoal separada, que o outro não vê</td><td>Mais contas</td></tr>
+            <tr><td>WhatsApp de cada um, por texto e áudio</td><td>Foto do cupom</td></tr>
+            <tr><td>Dois cartões, com fatura e parcelas</td><td>Mais cartões e importação de extrato</td></tr>
+            <tr><td>Registro de quem lançou e de onde o dinheiro saiu</td><td>Acerto automático de quem deve a quem</td></tr>
+          </tbody>
+        </table>
+
+        <h2>As dúvidas que todo casal tem</h2>
+        <ul>
+          {DORES.map((d) => (
+            <li><a href={`/para/casal/${d.slug}/`}>{d.nome}</a></li>
+          ))}
+        </ul>
+
         <h2>Os três jeitos de fazer isso dar errado</h2>
         <p>
           <strong>Uma conta só, com a mesma senha.</strong> Funciona até o dia em
@@ -202,7 +284,9 @@ const dados = grafo(
         </div>
         <p>
           Ainda decidindo entre planilha, outro app ou o Monnif?
-          <a href="/comparar/casal/">Veja a comparação para casais</a>.
+          <a href="/comparar/casal/">Veja a comparação para casais</a>,
+          <a href="/blog/melhor-app-financeiro-para-casal/">quanto cada app cobra pela segunda pessoa</a> e
+          <a href="/blog/monnif-ou-appbolso/">Monnif ou AppBolso</a>.
         </p>
       </div>
     </div>

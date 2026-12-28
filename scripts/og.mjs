@@ -14,6 +14,7 @@ import satori from "satori";
 import sharp from "sharp";
 import { RECURSOS } from "../src/data/recursos.ts";
 import { ALTERNATIVAS, artigo } from "../src/data/alternativas.ts";
+import { DORES } from "../src/data/casal.ts";
 
 const RAIZ = new URL("..", import.meta.url).pathname;
 const SAIDA = path.join(RAIZ, "public/og");
@@ -63,6 +64,7 @@ const paginas = [
   { caminho: "/comparar/", titulo: "Planilha, app ou Monnif?", etiqueta: "Comparar" },
   { caminho: "/perguntas/", titulo: "O Monnif é o melhor app financeiro? Pergunte.", etiqueta: "Perguntas e respostas" },
   { caminho: "/para/casal/", titulo: "O dinheiro é de dois. A conta também.", etiqueta: "Para casais" },
+  ...DORES.map((d) => ({ caminho: `/para/casal/${d.slug}/`, titulo: d.chamada.join(" "), etiqueta: "Para casais" })),
   { caminho: "/para/saber-onde-o-dinheiro-vai/", titulo: "O dinheiro não some. Ele sai em pedaços pequenos.", etiqueta: "Para onde vai o meu dinheiro" },
   { caminho: "/manifesto/", titulo: "No que a Monnif acredita", etiqueta: "Nossa história" },
   { caminho: "/seguranca/", titulo: "Dinheiro é assunto sério. Tratamos assim.", etiqueta: "Seus dados" },

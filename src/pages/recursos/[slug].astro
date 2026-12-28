@@ -136,6 +136,25 @@ const dados = grafo(
       </section>
     )}
 
+    {recurso.tabela && (
+      <section id="o-que-mandar" style="padding-top:0">
+        <div class="prose reveal" style="padding-bottom:0">
+          <h2>{recurso.tabela.titulo}</h2>
+          <table>
+            <thead><tr>{recurso.tabela.cabeca.map((c) => <th>{c}</th>)}</tr></thead>
+            <tbody>
+              {recurso.tabela.linhas.map((l) => <tr>{l.map((c) => <td>{c}</td>)}</tr>)}
+            </tbody>
+          </table>
+          <p>
+            Está comparando apps? Veja <a href="/blog/melhores-apps-financeiros-whatsapp/">os 10 melhores
+            apps financeiros grátis com WhatsApp</a>, <a href="/blog/monnif-ou-appbolso/">Monnif ou AppBolso</a> e
+            <a href="/blog/monnif-ou-ai-money/">Monnif ou AI Money</a>.
+          </p>
+        </div>
+      </section>
+    )}
+
     <section id="duvidas">
       <div class="sec-head center reveal">
         <h2>Perguntas comuns</h2>
